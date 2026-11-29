@@ -1381,9 +1381,9 @@ var CASES=[
 {name:"Эпический",tier:"Эпический",price:650,g:["Lush Bouquet","Input Key","Stellar Rocket","Light Sword","Victory Medal","Bow Tie"]},
 {name:"Легендарный",tier:"Легендарный",price:1600,g:["Valentine Box","Genie Lamp","Homemade Cake","Toy Bear","Swag Bag","Diamond Ring"]},
 {name:"Мифический",tier:"Мифический",price:4200,g:["Neko Helmet","Loot Bag","Bling Binky","Rare Bird","Low Rider","Westside Sign"]},
- {name:"Подарок дня",tier:"Редкий",price:0,free:1,g:["Plush Pepe"],fix:[[1,{n:"Plush Pepe"}]]},
- {name:"Коллекционный",tier:"Легендарный",price:0,free:1,g:["Durov's Cap"],fix:[[1,{n:"Durov's Cap"}]]},
- {name:"Суперприз",tier:"Мифический",price:0,free:1,g:["Rare Bird"],fix:[[1,{n:"Rare Bird"}]]}];
+ {name:"Подарок дня",tier:"Редкий",price:0,free:1,g:["Plush Pepe"],show:["Plush Pepe","Durov's Cap","Rare Bird"],fix:[[1,{n:"Plush Pepe"}]]},
+ {name:"Коллекционный",tier:"Легендарный",price:0,free:1,g:["Durov's Cap"],show:["Durov's Cap","Plush Pepe","Diamond Ring"],fix:[[1,{n:"Durov's Cap"}]]},
+ {name:"Суперприз",tier:"Мифический",price:0,free:1,g:["Rare Bird"],show:["Rare Bird","Plush Pepe","Durov's Cap"],fix:[[1,{n:"Rare Bird"}]]}];
 var PROMOS={STARDROP:50,SDSTARDROP:50,ALANHUILAN:100,SDBONUS507X4K2M9P:25};
 var PACKS=[{k:"dep50",s:25},{k:"dep100",s:50},{k:"dep250",s:125},{k:"dep500",s:250}];
 function uri(s){return "data:image/svg+xml;charset=utf8,"+encodeURIComponent("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'>"+s+"</svg>")}
@@ -1505,14 +1505,15 @@ for(var i=0;i<els.length;i++){var g=top[i%Math.max(1,top.length)];if(g){els[i].s
 lastSig="";paint();$("crk").innerHTML=rocket();if(UI&&UI.sp)UI.sp.innerHTML=rocket()}
 function cGifts(c){if(c._g)return c._g;var a=[],i;for(i=0;i<c.g.length;i++)if(BY[c.g[i]])a.push(BY[c.g[i]]);
 if(a.length<3)for(i=0;i<GIFTS.length&&a.length<4;i++)if(a.indexOf(GIFTS[i])<0)a.push(GIFTS[i]);c._g=a;return a}
+function cPreview(c){var names=c.show||c.g,a=[];for(var i=0;i<names.length&&a.length<3;i++)if(BY[names[i]])a.push(BY[names[i]]);if(a.length<3)for(var j=0;j<GIFTS.length&&a.length<3;j++)if(a.indexOf(GIFTS[j])<0)a.push(GIFTS[j]);return a}
 function cLoot(c){if(c._l)return c._l;if(c.fix){c._l=c.fix.filter(function(l){return !l[1].n||BY[l[1].n]});return c._l}
 var gs=cGifts(c),l=[],i;for(i=0;i<gs.length;i++)l.push([cl(Math.round(46*c.price/gs[i].price),3,46),{n:gs[i].name}]);
 l.push([4,{s:Math.max(3,Math.round(c.price*.15))}]);l.push([2,{s:Math.max(8,Math.round(c.price*.4))}]);c._l=l;return c._l}
 function tile(e){if(e.z)return{i:NONE,t:"Пусто"};if(e.n){var g=BY[e.n];return{i:g?g.img:STAR,t:e.n}}return{i:STAR,t:"+"+ns(e.s)+" ⭐"}}
 function lv(e){return e.z?0:e.n?(BY[e.n]?BY[e.n].price:0):e.s}
 function bestGift(w){var r=null,i;for(i=0;i<GIFTS.length;i++)if(GIFTS[i].price<=w&&(!r||GIFTS[i].price>r.price))r=GIFTS[i];return r}
-function paintCases(){var h="";CASES.forEach(function(c,i){var w=c.free?Math.max(0,D.freeAt+DAY-Date.now()):0,gs=cGifts(c).slice(0,4),art="";
-for(var j=0;j<gs.length;j++){var o=j-(gs.length-1)/2;art+='<img src="'+gs[j].img+'" '+fb()+' style="left:calc(50% + '+(o*22)+'px - 22px);transform:rotate('+(o*9)+'deg) scale('+(1-Math.abs(o)*.08).toFixed(2)+');z-index:'+(9-Math.abs(o))+'">'}
+function paintCases(){var h="";CASES.forEach(function(c,i){var w=c.free?Math.max(0,D.freeAt+DAY-Date.now()):0,gs=cPreview(c),art="";
+for(var j=0;j<gs.length;j++){var o=j-1;art+='<img src="'+gs[j].img+'" '+fb()+' style="left:calc(50% + '+(o*31)+'px - 22px);transform:rotate('+(o*7)+'deg) scale('+(1-Math.abs(o)*.06).toFixed(2)+');z-index:'+(9-Math.abs(o))+'">'}
 h+='<div class="case" style="--tc:'+TIER[c.tier]+'" onclick="Vault.view('+i+')"><span class="tr">'+c.tier+'</span><span class="nf">'+cGifts(c).length+' NFT</span><div class="art"><div class="gw"></div><div class="plt"></div><div class="fan">'+art+'</div></div><div class="cft"><h3>'+c.name+'</h3><div class="prc'+(c.free?" free":"")+'" id="cp'+i+'">'+(c.free?(w>0?hms(w):"FREE"):"⭐ "+c.price)+'</div></div></div>'});
 $("cG").innerHTML=h}
 function paintCatalog(){var el=$("sdGiftCatalog");if(!el)return;var h="";GIFTS.forEach(function(g){h+='<div class="sd-gift-card"><div class="sd-gift-img"><img loading="lazy" src="'+g.img+'" alt="'+g.name+'" onerror="this.parentNode.classList.add(\'broken\');this.remove()"></div><div class="sd-gift-name">'+g.name+'</div><div class="sd-gift-value">⭐ '+ns(g.price)+' <small>игровая оценка</small></div></div>'});el.innerHTML=h;$("sdCatCount").textContent=GIFTS.length+" шт."}
