@@ -1319,6 +1319,7 @@ input::placeholder{color:#8197b4!important}
     <div class="mi m"><u>MINES</u><div class="mg"><span class="mt"><i style="animation-delay:.1s">💎</i></span><span class="mt"><i style="animation-delay:.5s">💎</i></span><span class="mt"><i style="animation-delay:.9s">💣</i></span><span class="mt"><i style="animation-delay:1.3s">💎</i></span><span class="mt"><i style="animation-delay:.3s">💎</i></span><span class="mt"><i style="animation-delay:.7s">💎</i></span><span class="mt"><i style="animation-delay:1.1s">💣</i></span><span class="mt"><i style="animation-delay:1.5s">💎</i></span><span class="mt"><i style="animation-delay:1.8s">💎</i></span></div></div>
    </div></button></div>
  <h2 class="rz" id="cH">Кейсы</h2><div class="cases" id="cG"></div>
+ <h2 class="rz" id="sdCatH">Каталог Telegram-подарков <em id="sdCatCount">0</em></h2><div class="sd-gift-catalog" id="sdGiftCatalog"></div>
  <h2 class="rz" id="iH">Инвентарь <em id="iC">0</em></h2><div class="shelf" id="iG"></div>
 </div>
 <div class="view" id="vFarm">
@@ -1368,7 +1369,7 @@ if(TGW){try{TGW.ready();TGW.expand()}catch(e){}}
 function ls(k,d){try{var v=localStorage.getItem(k);return v===null?d:v}catch(e){return d}}
 function ss(k,v){try{localStorage.setItem(k,v)}catch(e){}}
 var ACO=parseFloat(ls("gx_aco","0"))||0,AB=ls("gx_ab","0")==="1",lastAutoRound=0;
-var PR="Cookie Heart|50;Candy Cane|30;Xmas Stocking|30;Lol Pop|40;Evil Eye|40;Kissed Frog|50;Berry Box|100;Trapped Heart|100;Sakura Flower|80;Jelly Bunny|80;Crystal Ball|50;Voodoo Doll|50;Ice Cream|200;Clover Pin|220;Faith Amulet|200;Eternal Rose|250;Pretty Posy|250;Snow Globe|250;Swiss Watch|300;Ion Gem|300;Mousse Cake|200;Happy Brownie|180;Lush Bouquet|450;Input Key|450;Easter Egg|450;Stellar Rocket|500;Light Sword|500;Jolly Chimp|500;Victory Medal|650;Bow Tie|650;Pool Float|550;Money Pot|600;Valentine Box|800;Genie Lamp|800;Cupid Charm|950;Homemade Cake|1000;Toy Bear|1000;Gem Signet|1000;Swag Bag|1200;Diamond Ring|2500;Ionic Dryer|1800;Neko Helmet|4000;Loot Bag|4000;Khabib's Papakha|5500;Bling Binky|7000;Bonded Ring|7000;Rare Bird|8000;Low Rider|8000;Westside Sign|15000;Perfume Bottle|1000;Top Hat|2000;Love Potion|2000;Snoop Cigar|2000";
+var PR="Cookie Heart|50;Candy Cane|30;Xmas Stocking|30;Lol Pop|40;Evil Eye|40;Kissed Frog|50;Berry Box|100;Trapped Heart|100;Sakura Flower|80;Jelly Bunny|80;Crystal Ball|50;Voodoo Doll|50;Ice Cream|200;Clover Pin|220;Faith Amulet|200;Eternal Rose|250;Pretty Posy|250;Snow Globe|250;Swiss Watch|300;Ion Gem|300;Mousse Cake|200;Happy Brownie|180;Lush Bouquet|450;Input Key|450;Easter Egg|450;Stellar Rocket|500;Light Sword|500;Jolly Chimp|500;Victory Medal|650;Bow Tie|650;Pool Float|550;Money Pot|600;Valentine Box|800;Genie Lamp|800;Cupid Charm|950;Homemade Cake|1000;Toy Bear|1000;Gem Signet|1000;Swag Bag|1200;Diamond Ring|2500;Ionic Dryer|1800;Neko Helmet|4000;Loot Bag|4000;Khabib's Papakha|5500;Bling Binky|7000;Bonded Ring|7000;Rare Bird|8000;Low Rider|8000;Westside Sign|15000;Perfume Bottle|1000;Top Hat|2000;Love Potion|2000;Snoop Cigar|2000;Whip Cupcake|50;Joyful Bundle|300;Sky Stilettos|300;Love Candle|100;Mood Pack|500;Instant Ramen|50;Snoop Dogg|200;B-Day Candle|350;Fresh Socks|100;Lunar Snake|25;Desk Calendar|150;Snake Box|25;Pet Snake|25;Spring Basket|150;Party Sparkler|15;Jester Hat|15;Ginger Cookie|15;UFC Strike|250;Moon Pendant|100;Restless Jar|200;Holiday Drink|25;Tama Gadget|50;Hypno Lollipop|25;Jack-in-the-Box|300;Star Notepad|25;Spy Agaric|15;Spiced Wine|15;Big Year|50;Winter Wreath|25;Santa Hat|50;Jingle Bells|25;Hex Pot|15;Witch Hat|15;Eternal Candle|25;Bunny Muffin|50;Hanging Star|50;Vintage Cigar|100;Sleigh Bell|200;Mad Pumpkin|25;Skull Flower|25;Snow Mittens|100;Record Player|50;Flying Broom|15;Signet Ring|150;Sharp Tongue|50;Electric Skull|25;Scared Cat|25;Mini Oscar|500;Nail Bracelet|10000;Astral Shard|500;Magic Potion|50;Mighty Arm|10000;Precious Peach|1000;Artisan Brick|5000;Heroic Helmet|5000;Durov's Cap|1000;Heart Locket|10000;Plush Pepe|2000;Trojan Horse|500;Telegram Pin|500";
 var PM={};PR.split(";").forEach(function(s){var a=s.split("|");PM[a[0].toLowerCase()]=+a[1]});
 var FB=[["5170314324215857265","Lush Bouquet"],["5168043875654172773","Victory Medal"],["5170521118301225164","Ion Gem"],["5170690322832818290","Diamond Ring"],["5170594532177215681","Pretty Posy"],["5168103777563050263","Eternal Rose"],["5170250947678437525","Cookie Heart"],["5170145012310081615","Berry Box"]];
 var GIFTS=[],BY={},UI=null;
@@ -1511,6 +1512,7 @@ function paintCases(){var h="";CASES.forEach(function(c,i){var w=c.free?Math.max
 for(var j=0;j<gs.length;j++){var o=j-(gs.length-1)/2;art+='<img src="'+gs[j].img+'" '+fb()+' style="left:calc(50% + '+(o*22)+'px - 22px);transform:rotate('+(o*9)+'deg) scale('+(1-Math.abs(o)*.08).toFixed(2)+');z-index:'+(9-Math.abs(o))+'">'}
 h+='<div class="case" style="--tc:'+TIER[c.tier]+'" onclick="Vault.view('+i+')"><span class="tr">'+c.tier+'</span><span class="nf">'+cGifts(c).length+' NFT</span><div class="art"><div class="gw"></div><div class="plt"></div><div class="fan">'+art+'</div></div><div class="cft"><h3>'+c.name+'</h3><div class="prc'+(c.free?" free":"")+'" id="cp'+i+'">'+(c.free?(w>0?hms(w):"FREE"):"⭐ "+c.price)+'</div></div></div>'});
 $("cG").innerHTML=h}
+function paintCatalog(){var el=$("sdGiftCatalog");if(!el)return;var h="";GIFTS.forEach(function(g){h+='<div class="sd-gift-card"><div class="sd-gift-img"><img loading="lazy" src="'+g.img+'" alt="'+g.name+'" onerror="this.parentNode.classList.add(\'broken\');this.remove()"></div><div class="sd-gift-name">'+g.name+'</div><div class="sd-gift-value">⭐ '+ns(g.price)+' <small>игровая оценка</small></div></div>'});el.innerHTML=h;$("sdCatCount").textContent=GIFTS.length+" шт."}
 function paintInv(){$("iC").textContent=D.bag.length;
 if(!D.bag.length){$("iG").innerHTML='<div class="emp">Пусто — открой кейс 🎁</div>';return}
 var h="";D.bag.slice(0,90).forEach(function(nm,i){var g=BY[nm];if(!g)return;
@@ -1521,7 +1523,7 @@ var u=TGW&&TGW.initDataUnsafe&&TGW.initDataUnsafe.user;
 if(D.photo)$("ava").innerHTML='<img src="'+D.photo+'" style="width:100%;height:100%;object-fit:cover">';
 else $("ava").textContent=((u&&u.first_name)||D.name||"?")[0].toUpperCase();
 var sig=D.bal+"|"+D.bag.join(",")+"|"+GIFTS.length;
-if(sig!==lastSig){lastSig=sig;paintCases();paintInv()}
+if(sig!==lastSig){lastSig=sig;paintCases();paintInv();paintCatalog()}
 Farm.paint();Refs.paint();
 document.querySelectorAll(".rz").forEach(function(v){v.classList.add("in")})}
 function sell(i){var g=BY[D.bag[i]];if(!g)return;D.bag.splice(i,1);D.bal=r2(D.bal+g.price);save();hap("t");toast("Продано за "+ns(g.price)+" ⭐","w")}
@@ -2083,6 +2085,18 @@ after(Dep,"open",function(){var m=$("dm");if(m)m.insertAdjacentHTML("beforebegin
 </script>
 <!-- ===== /SKELETDROP PERFORMANCE PATCH ===== -->
 
+
+<style id="sd-gift-catalog-style">
+.sd-gift-catalog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:10px 0 24px}
+.sd-gift-card{min-width:0;padding:9px 7px 10px;border-radius:15px;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018)),var(--p1);border:1px solid rgba(255,255,255,.075);text-align:center;overflow:hidden}
+.sd-gift-img{height:82px;display:flex;align-items:center;justify-content:center;margin-bottom:7px;border-radius:11px;background:radial-gradient(circle,rgba(45,212,191,.11),transparent 70%)}
+.sd-gift-img img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 5px 9px rgba(0,0,0,.28))}
+.sd-gift-img.broken:after{content:"изображение недоступно";font-size:8px;color:var(--dm)}
+.sd-gift-name{font-size:10px;line-height:1.25;font-weight:850;min-height:25px;overflow-wrap:anywhere}
+.sd-gift-value{font-size:10px;font-weight:900;color:var(--tl);margin-top:5px}
+.sd-gift-value small{display:block;font-size:7px;font-weight:700;color:var(--dm);margin-top:2px}
+@media(min-width:560px){.sd-gift-catalog{grid-template-columns:repeat(4,minmax(0,1fr))}.sd-gift-img{height:105px}}
+</style>
 </body> ПОСЛЕ предыдущих блоков ===== -->
 <style id="sd-rocket-css">
 /* экран с космосом крупнее, ракета поверх всего */
