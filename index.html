@@ -1544,7 +1544,7 @@ var Refs={paint:function(){if($("refT"))$("refT").textContent=refLink()},
 check:function(){var b=$("refB");b.disabled=true;b.innerHTML='<span class="spn"></span> Проверяем…';
 setTimeout(function(){b.disabled=false;b.textContent="🔍 Проверить приглашения";
 $("refM").innerHTML='<b style="color:#ff6b6b">0 из 5 приглашённых открыли кейс</b>';toast("Условие не выполнено","l");hap("l")},1500)}};
-var Dep={open:function(){sheet('<h2>⭐ Пополнение</h2><div class="lb">Звёзды Telegram · 1:1</div><div class="bnd">'+PACKS.map(function(p){return '<div class="bn" onclick="Dep.buy(\''+p.k+'\','+p.s+')"><div class="s">⭐ '+p.s+'</div><div class="r">+'+p.s+'</div></div>'}).join("")+'</div><div class="lb">Промокод</div><input class="fd" id="pf" placeholder="STAR DROP"><button class="act gh" onclick="Dep.promo()">Активировать</button><div class="ms" id="dm"></div>')},
+var Dep={open:function(){sheet('<h2>⭐ Пополнение</h2><div class="lb">Звёзды Telegram · 1:1</div><div class="bnd">'+PACKS.map(function(p){return '<div class="bn" onclick="Dep.buy(\''+p.k+'\','+p.s+')"><div class="s">⭐ '+p.s+'</div><div class="r">+'+p.s+'</div></div>'}).join("")+'</div><div class="lb">Промокод</div><input class="fd" id="pf" placeholder="Промокод"><button class="act gh" onclick="Dep.promo()">Активировать</button><div class="ms" id="dm"></div>')},
 buy:function(k,s){if(!TGI)return toast("Открой игру через бота","l");if(!TGW.openInvoice)return toast("Обнови Telegram","l");
 var m=$("dm");if(m)m.textContent="Создаю счёт…";toast("Создаю счёт…");
 api("/api/invoice",{pkg:k,stars:s},60000).then(function(j){
@@ -1569,7 +1569,7 @@ api("/api/verify",{},45000).then(function(j){
 if(j&&j.ok&&j.sub){D.sub=1;sv0();toast("Подписка подтверждена","w");hap("w");setTimeout(function(){Vault.view(i)},500);return}
 D.sub=0;sv0();if(b){b.disabled=false;b.textContent="🔍 Проверить подписку"}
 if(s){s.className="stp fail";s.querySelector(".sn").textContent="✕"}
-var why=!TGI?"Открой игру через бота":!j?"Сервер спит — открой skeletdrop-bot666.onrender.com в браузере":j.err?"Бот не админ канала: t.me/SkeletDropBot?startchannel":"Подписки нет — вступи в @SkelwtDrop";
+var why=!TGI?"Открой игру через бота":(!j||j.err)?"Подписка не подтверждена":"Подписки нет — вступи в @SkelwtDrop";
 if(m)m.innerHTML='<b style="color:#ff6b6b">'+why+'</b>';toast("Не подтверждено","l");hap("l")})},
 go:function(i){var c=CASES[i];
 if(c.free){if(D.freeAt+DAY>Date.now())return toast("Кейс через "+hms(D.freeAt+DAY-Date.now()),"l");
