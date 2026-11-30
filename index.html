@@ -1564,7 +1564,7 @@ var ch="";if(c.free)ch='<div class="stp'+(D.sub?" done":"")+'" id="chStep"><div 
 sheet('<h2>'+c.name+'</h2><div class="ch" style="--tc:'+TIER[c.tier]+'"><div><div class="n">'+c.name+'</div><div class="t">'+c.tier+'</div></div><div class="p">'+(c.free?"FREE":"⭐ "+c.price)+'</div></div><div class="strip"><div class="ndl"></div><div class="trk">'+cs+'</div></div><button class="act'+(c.free?"":" gd")+'" onclick="Vault.go('+i+')"'+dis+'>'+btn+'</button>'+ch+'<div class="lb">Может выпасть</div><div class="dps" style="--tc:'+TIER[c.tier]+'">'+rows.map(function(r){var x=tile(r.e);return '<div class="dp'+(r.v===mx?" best":"")+'"><img src="'+x.i+'" '+fb()+'><div class="n">'+x.t+'</div><div class="v">'+(r.v?ns(r.v)+" ⭐":"—")+'</div></div>'}).join("")+'</div>',1)},
 checkSub:function(i){var b=$("gChk"),m=$("subMsg"),s=$("chStep");
 if(b){b.disabled=true;b.innerHTML='<span class="spn"></span> Проверяем…'}
-if(m)m.textContent="Будим сервер, до 40 сек";
+if(m)m.textContent="Проверяем";
 api("/api/verify",{},45000).then(function(j){
 if(j&&j.ok&&j.sub){D.sub=1;sv0();toast("Подписка подтверждена","w");hap("w");setTimeout(function(){Vault.view(i)},500);return}
 D.sub=0;sv0();if(b){b.disabled=false;b.textContent="🔍 Проверить подписку"}
