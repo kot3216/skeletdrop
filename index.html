@@ -1778,7 +1778,7 @@ if(x>=ENG.cap)engCrash();else{ENG.x=x;var u=0;ENG.pl.forEach(function(p){if(!p.m
 else if(ENG.ph==="crash"&&el>=3600)engRound();
 if(UI)Crash.bar();
 var c=$("cov");if(c)c.textContent=ENG.ph==="bet"?"Ставки открыты":ENG.ph==="fly"?"Полёт ×"+ENG.x.toFixed(2):ENG.ph==="count"?"Старт…":"Краш ×"+ENG.cap.toFixed(2)}
-setInterval(engTick,80);
+setInterval(engTick,120);
 var Crash={open:function(){stop();
 sheet('<h2>CRASH</h2><div class="phbar"><span class="st" id="cph">—</span><span class="tm" id="ctm">—</span></div>'+
 '<div class="cos" id="cs">'+spaceHTML()+'<div class="ship" id="sp">'+rocket()+'</div><div class="bom" id="bm"></div><div class="bigm" id="cx">×1.00</div><div class="fst" id="cst">—</div><div class="cdown" id="cd" style="display:none"><b id="cdn">3</b><small>РАКЕТА СТАРТУЕТ</small></div></div>'+
@@ -2085,70 +2085,16 @@ var _ud=Up.done;Up.done=function(){var tg=UP.tgt;_ud.apply(this,arguments);try{v
 <style id="sd-smoothness-patch">
 /* Keep the visual effects, but make expensive layers lighter on touch devices. */
 @media (max-width:700px), (hover:none) and (pointer:coarse){
- .veil,.pv{backdrop-filter:blur(3px)!important;-webkit-backdrop-filter:blur(3px)!important}
+ .veil,.pv{backdrop-filter:blur(2px)!important;-webkit-backdrop-filter:blur(2px)!important}
  .sh,.pp,header,.dock,.live,.case,.it,.act.gh,.x,.fd,.phbar,.stakebtn,.ac,.cbHead,.fhero,.tags span,.tr,.nf,.cdown{
   backdrop-filter:blur(4px) saturate(115%)!important;
   -webkit-backdrop-filter:blur(4px) saturate(115%)!important
  }
 }
 /* Only pause decorative CSS motion when its element is well outside the viewport. */
-.sd-anim-paused{animation-play-state:paused!important}
-.sd-anim-paused::before,.sd-anim-paused::after{animation-play-state:paused!important}
+/* Off-screen animation scanning intentionally omitted: avoid main-thread work. */
 </style>
-<script id="sd-smoothness-patch-js">
-(function(){
- "use strict";
- if(!("IntersectionObserver" in window) || !document.documentElement) return;
- var io=new IntersectionObserver(function(entries){
-  for(var i=0;i<entries.length;i++){
-   var e=entries[i],el=e.target;
-   if(e.isIntersecting && !document.hidden) el.classList.remove("sd-anim-paused");
-   else el.classList.add("sd-anim-paused");
-  }
- },{root:null,rootMargin:"120px 0px",threshold:0});
- var seen=new WeakSet(),queued=false,pending=[];
- function animated(el){
-  if(!el || el.nodeType!==1 || seen.has(el)) return;
-  seen.add(el);
-  var yes=false;
-  try{
-   yes=getComputedStyle(el).animationName!=="none" ||
-    getComputedStyle(el,"::before").animationName!=="none" ||
-    getComputedStyle(el,"::after").animationName!=="none";
-  }catch(e){}
-  if(yes) io.observe(el);
- }
- function scan(root){
-  if(root.nodeType===1) animated(root);
-  if(root.querySelectorAll){
-   var a=root.querySelectorAll("*");
-   for(var i=0;i<a.length;i++) animated(a[i]);
-  }
- }
- function schedule(root){
-  if(root) pending.push(root);
-  if(queued) return;
-  queued=true;
-  requestAnimationFrame(function(){
-   queued=false;
-   var batch=pending;pending=[];
-   for(var i=0;i<batch.length;i++) scan(batch[i]);
-  });
- }
- if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",function(){scan(document);},{once:true});
- else scan(document);
- var mo=new MutationObserver(function(records){
-  for(var i=0;i<records.length;i++){
-   var nodes=records[i].addedNodes;
-   for(var j=0;j<nodes.length;j++) if(nodes[j].nodeType===1) schedule(nodes[j]);
-  }
- });
- mo.observe(document.documentElement,{childList:true,subtree:true});
- document.addEventListener("visibilitychange",function(){
-  if(!document.hidden) scan(document);
- },{passive:true});
-})();
-</script>
+
 
 <!-- ===== /SKELETDROP PERFORMANCE PATCH ===== -->
 
