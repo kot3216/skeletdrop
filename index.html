@@ -1280,7 +1280,89 @@ input::placeholder{color:#8197b4!important}
  .cos::before,.cos::after,.cos.fly .bigm{animation:none!important}
 }
 </style>
-</head>
+
+<style id="skeletgift-v2-premium">
+/* SkeletGift 2.0 — premium coral/ice-blue visual layer */
+:root{
+ --bg:#070b18;--bg2:#0b1426;--p1:#101d33;--p2:#172944;
+ --tl:#63c9ff;--tl2:#2699e8;--tl3:#b8eaff;
+ --co:#ff718c;--co2:#f34f75;
+ --tx:#f3f7ff;--dm:#9aabc7;--d2:#6f819f;
+ --gl:linear-gradient(145deg,rgba(135,205,255,.13),rgba(255,255,255,.025) 48%,rgba(255,113,140,.07));
+ --gl2:linear-gradient(145deg,rgba(120,190,255,.09),rgba(255,255,255,.018));
+ --gb:1px solid rgba(158,210,255,.17);
+ --gs:0 18px 48px rgba(0,0,0,.42),inset 0 1px 0 rgba(220,242,255,.18);
+ --gs2:0 8px 26px rgba(0,0,0,.32),inset 0 1px 0 rgba(220,242,255,.12);
+}
+body{
+ background:radial-gradient(ellipse at 50% -15%,rgba(38,153,232,.19),transparent 43%),radial-gradient(ellipse at 100% 38%,rgba(243,79,117,.075),transparent 32%),#070b18;
+}
+header{
+ background:rgba(7,13,27,.78);border-bottom:1px solid rgba(125,190,255,.13);
+ box-shadow:0 12px 34px rgba(0,0,0,.22);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);
+}
+.tu,.act:not(.gh){
+ background:linear-gradient(110deg,#48baff,#258fe4 58%,#ff718c);
+ border:0;box-shadow:0 8px 24px rgba(38,153,232,.22);color:#06101e;
+}
+.sd-hero{
+ position:relative;isolation:isolate;overflow:hidden;
+ border:1px solid rgba(133,199,255,.2)!important;
+ border-radius:27px!important;
+ background:radial-gradient(ellipse at 76% 8%,rgba(67,179,255,.24),transparent 38%),radial-gradient(ellipse at 9% 100%,rgba(255,103,139,.18),transparent 42%),linear-gradient(135deg,#12243d 0%,#0b1427 52%,#101a32 100%)!important;
+ box-shadow:0 24px 58px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.13)!important;
+}
+.sd-hero:after{
+ content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.25;
+ background:linear-gradient(115deg,transparent 15%,rgba(255,255,255,.12) 48%,transparent 62%);
+ transform:translateX(-40%);animation:sg-sheen 9s ease-in-out infinite;
+}
+@keyframes sg-sheen{0%,35%{transform:translateX(-65%)}75%,100%{transform:translateX(65%)}}
+.sd-kicker{color:#8fd7ff!important;letter-spacing:.19em!important}
+.sd-kicker i,.ltg .dot{background:#56c7ff!important;box-shadow:0 0 14px rgba(86,199,255,.8)!important}
+.sd-version{border-color:rgba(255,255,255,.18)!important;background:rgba(255,255,255,.06)!important}
+.sd-title{letter-spacing:-.065em!important;text-shadow:0 10px 35px rgba(0,0,0,.32)}
+.sd-title span{background:linear-gradient(100deg,#75d5ff 5%,#d8f3ff 47%,#ff8ba5 95%)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important}
+.sd-subtitle{color:#b9cce5!important;letter-spacing:.2em!important}
+.sd-stat{border-color:rgba(166,211,255,.14)!important;background:rgba(255,255,255,.045)!important;backdrop-filter:blur(12px)}
+.sd-stat strong{color:#80d4ff!important}
+.sd-orbit{border-color:rgba(113,199,255,.22)!important}
+.live{border:1px solid rgba(129,194,255,.14)!important;background:rgba(14,27,47,.72)!important;border-radius:16px!important;backdrop-filter:blur(18px)}
+.ltg{color:#a9c6e8!important}
+.gc,.ph,.case,.ci,.shelf>*{
+ border-color:rgba(135,196,255,.16)!important;
+ box-shadow:0 14px 36px rgba(0,0,0,.26),inset 0 1px 0 rgba(255,255,255,.1)!important;
+}
+.gc,.ph{border-radius:23px!important;overflow:hidden}
+.gc:active,.ph:active,.case:active{transform:scale(.985)}
+.gc.crash{background:radial-gradient(ellipse at 50% 5%,rgba(49,159,255,.23),transparent 55%),linear-gradient(145deg,#142a49,#0b1427)!important}
+.gc.upg{background:radial-gradient(ellipse at 50% 25%,rgba(255,113,140,.2),transparent 56%),linear-gradient(145deg,#302039,#111a31)!important}
+.ph{background:radial-gradient(ellipse at 75% 15%,rgba(75,190,255,.18),transparent 42%),linear-gradient(145deg,#142b47,#0b1427)!important}
+.gt b,.ptx b{letter-spacing:.1em!important}
+h2{letter-spacing:-.025em}
+h2 em{background:rgba(75,184,255,.13)!important;color:#8bd8ff!important;border:1px solid rgba(112,195,255,.18)}
+button,.act,.tu{transition:transform .18s ease,filter .18s ease,box-shadow .18s ease}
+button:active,.act:active,.tu:active{filter:brightness(1.12)}
+.view{animation:sg-view-in .32s ease both}
+@keyframes sg-view-in{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+#loader{background:radial-gradient(ellipse at 50% 34%,#152b49,#060a14 72%)!important}
+.lglow{background:radial-gradient(circle,rgba(75,184,255,.24),transparent 68%)!important}
+.lring{border-color:rgba(105,202,255,.35)!important}
+.lsk{filter:drop-shadow(0 0 22px rgba(80,185,255,.35))}
+.lgo{letter-spacing:-.045em}
+@media(max-width:420px){
+ .sd-hero{border-radius:22px!important}
+ .sd-title{font-size:clamp(36px,10vw,52px)!important}
+ .sd-hero-bottom{gap:7px!important}
+ .sd-stat{padding:9px 7px!important}
+ .sd-stat span{font-size:8px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ .sd-hero:after,.view{animation:none!important}
+ *,*:before,*:after{scroll-behavior:auto!important;transition-duration:.01ms!important}
+}
+</style>
+\n</head>
 <body>
 <div id="loader"><div class="lglow"></div><div class="lring"></div>
 <img class="lgc p0" alt=""><img class="lgc p1" alt=""><img class="lgc p2" alt=""><img class="lgc p3" alt="">
@@ -1296,7 +1378,7 @@ input::placeholder{color:#8197b4!important}
 <div class="view on" id="vMain">
  <div class="sd-hero">
  <div class="sd-hero-top"><span class="sd-kicker"><i></i> DIGITAL LOOT ARENA</span><span class="sd-version">SEASON 01</span></div>
- <div class="sd-title">SKELET<span>DROP</span><b>®</b></div>
+ <div class="sd-title">SKELET<span>GIFT</span><b>®</b></div>
  <div class="sd-subtitle">ОТКРЫВАЙ. ИГРАЙ. СОБИРАЙ.</div>
  <div class="sd-hero-bottom"><div class="sd-stat"><strong>✦</strong><span>ВИРТУАЛЬНЫЕ ПОДАРКИ</span></div><div class="sd-stat"><strong>◈</strong><span>МИНИ-ИГРЫ</span></div><div class="sd-stat"><strong>⚡</strong><span>LIVE-РАУНДЫ</span></div></div>
  <div class="sd-orbit sd-orbit-a"></div><div class="sd-orbit sd-orbit-b"></div><div class="sd-cross">✳</div>
