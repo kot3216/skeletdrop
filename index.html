@@ -2201,5 +2201,56 @@ window.rocket=function(){
 })();
 </script>
 <!-- ===== /SKELETDROP ROCKET ===== -->
+
+
+<!-- SKELETDROP PREMIUM PASS: coral-blue liquid glass -->
+<style id="sd-premium-pass">
+:root{
+ --bg:#080e1b;--bg2:#0d1729;--p1:#111d32;--p2:#172641;
+ --tl:#79b7ff;--tl2:#4b91e8;--tl3:#c5e2ff;
+ --co:#ff8588;--co2:#f36b78;--gd:#ffd27a;--gd2:#f4ad4e;--gd3:#fff0c9;
+ --vi:#b8a5ff;--vi2:#8c75ed;--tx:#f2f6ff;--dm:#a2b0c9;--d2:#71819e;
+ --gl:linear-gradient(145deg,rgba(255,255,255,.105),rgba(255,255,255,.025) 48%,rgba(121,183,255,.055));
+ --gl2:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.018) 55%,rgba(255,133,136,.035));
+ --gb:1px solid rgba(190,216,255,.16);
+ --gs:0 12px 36px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.18),inset 0 -1px 0 rgba(255,255,255,.035);
+ --gs2:0 6px 22px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.13);
+}
+body{background-color:var(--bg);background-image:radial-gradient(60% 36% at 0% 0%,rgba(75,145,232,.17),transparent 70%),radial-gradient(45% 34% at 100% 7%,rgba(255,133,136,.12),transparent 72%),radial-gradient(55% 40% at 50% 100%,rgba(140,117,237,.075),transparent 75%)}
+header{background:rgba(10,17,31,.76);border-bottom:1px solid rgba(190,216,255,.13);box-shadow:0 8px 30px rgba(0,0,0,.2)}
+.tu,.tb button.on,.bdg{background:linear-gradient(135deg,#fff 0%,#c5e2ff 35%,#79b7ff 72%,#4b91e8 100%);color:#07182d;border-color:rgba(255,255,255,.5);box-shadow:0 7px 22px rgba(75,145,232,.25),inset 0 1px 0 rgba(255,255,255,.8)}
+h2:before{background:linear-gradient(180deg,var(--co),var(--tl));box-shadow:0 0 12px rgba(121,183,255,.35)}
+.live,.tk,.ch,.dp,.q button,.tb button,.lg span,.cl,.strip,.case,.it,.gc,.cv,.sh,.pp,.fd,.phbar,.stakebtn,.ac,.cbHead,.fhero,.tr,.nf,.cdown{border-color:rgba(190,216,255,.15)}
+.gc,.cv,.case,.it{box-shadow:0 14px 34px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,255,255,.2)}
+.gc:focus-visible,.cv:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,[role="button"]:focus-visible{outline:2px solid var(--tl3);outline-offset:3px}
+button{touch-action:manipulation}button:disabled{cursor:not-allowed;filter:saturate(.55)}
+button:not(:disabled){transition:transform .16s ease,filter .16s ease,box-shadow .16s ease}
+button:not(:disabled):active{transform:translateY(1px) scale(.975)}
+input,select,textarea{accent-color:var(--tl2)}::selection{background:rgba(121,183,255,.3);color:#fff}
+@media(min-width:760px){main{padding-left:18px;padding-right:18px}.hub{gap:14px}}
+@media(max-width:520px){header{padding:9px 11px}.tu{min-height:42px;padding:10px 13px}main{padding-left:10px;padding-right:10px}.gc,.cv{border-radius:20px}}
+@media(hover:hover) and (pointer:fine){.gc:hover,.cv:hover{transform:translateY(-2px);filter:brightness(1.06)}.tu:hover{filter:brightness(1.06);box-shadow:0 10px 26px rgba(75,145,232,.32)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+<script id="sd-premium-pass-js">
+(function(){
+ "use strict";
+ var root=document.documentElement,meta=document.querySelector('meta[name="theme-color"]');
+ if(meta)meta.setAttribute("content","#080e1b");
+ function syncViewport(){var h=window.visualViewport?window.visualViewport.height:window.innerHeight;root.style.setProperty("--sd-vh",Math.max(1,h)*.01+"px")}
+ syncViewport();window.addEventListener("resize",syncViewport,{passive:true});
+ if(window.visualViewport)window.visualViewport.addEventListener("resize",syncViewport,{passive:true});
+ function syncHidden(){root.classList.toggle("sd-premium-hidden",document.hidden)}
+ document.addEventListener("visibilitychange",syncHidden,{passive:true});syncHidden();
+ document.querySelectorAll(".gc,.cv").forEach(function(el){
+  if(!el.hasAttribute("tabindex"))el.setAttribute("tabindex","0");
+  if(!el.hasAttribute("role"))el.setAttribute("role","button");
+  el.addEventListener("keydown",function(e){if((e.key==="Enter"||e.key===" ")&&typeof el.click==="function"){e.preventDefault();el.click()}});
+ });
+})();
+</script>
+<style id="sd-premium-hidden-motion">.sd-premium-hidden *,.sd-premium-hidden *::before,.sd-premium-hidden *::after{animation-play-state:paused!important}</style>
+<!-- /SKELETDROP PREMIUM PASS -->
+
 </body>
 </html>
