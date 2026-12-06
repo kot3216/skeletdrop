@@ -2672,5 +2672,68 @@ header .bal{color:#fff;text-shadow:0 0 18px rgba(131,200,255,.15)}
 <script id="sd-rocket-cover-v8">
 (function(){function addCoverRocket(){var a=document.querySelector(".sd-card-art.arena");if(!a||a.querySelector(".rin")||typeof window.rocket!=="function")return;a.innerHTML=window.rocket()}addCoverRocket();setTimeout(addCoverRocket,300)})();
 </script>
+
+<style id="sd-game-polish-v9">
+/* Refined game screens: cleaner hierarchy, stronger artwork, no gameplay changes */
+.sd-homecard.sd-upgrader-card{
+ position:relative!important;isolation:isolate;overflow:hidden;
+ background:linear-gradient(112deg,#171a32 0%,#282344 48%,#142c3d 100%)!important;
+ border:1px solid rgba(190,174,255,.28)!important;
+ box-shadow:0 15px 34px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.1)!important
+}
+.sd-homecard.sd-upgrader-card:before{
+ content:"";position:absolute;z-index:-1;width:190px;height:190px;right:8px;top:50%;
+ transform:translateY(-50%);border-radius:50%;
+ background:radial-gradient(circle,rgba(174,153,255,.24),rgba(107,204,220,.11) 42%,transparent 70%)
+}
+.sd-homecard.sd-upgrader-card:after{
+ content:"";position:absolute;right:22px;top:50%;width:118px;height:118px;
+ transform:translateY(-50%) rotate(-18deg);border-radius:50%;
+ border:1px solid rgba(196,183,255,.36);
+ box-shadow:0 0 0 10px rgba(196,183,255,.035),0 0 0 22px rgba(196,183,255,.025);
+ background:radial-gradient(circle at 50% 50%,rgba(255,255,255,.12) 0 3px,transparent 4px),
+ conic-gradient(from 20deg,transparent 0 16%,rgba(183,165,255,.8) 17% 19%,transparent 20% 57%,rgba(119,219,226,.65) 58% 60%,transparent 61%)
+}
+.sd-homecard.sd-upgrader-card .sd-chip{background:rgba(183,165,255,.13)!important;color:#d9ceff!important;border:1px solid rgba(183,165,255,.25)}
+.sd-homecard.sd-upgrader-card strong{color:#f3efff!important;letter-spacing:1.8px;text-shadow:0 2px 14px rgba(183,165,255,.18)}
+.sd-homecard.sd-upgrader-card small{color:#b9b4d1!important}
+.sd-homecard.sd-upgrader-card .sd-card-art{filter:drop-shadow(0 8px 15px rgba(0,0,0,.3))}
+.sd-homecard.sd-upgrader-card .sd-card-art b{color:#e2d8ff!important;text-shadow:0 2px 14px rgba(180,157,255,.35)}
+/* Common game window */
+.sh{background:radial-gradient(ellipse at 50% 0%,rgba(146,170,220,.12),transparent 47%),linear-gradient(155deg,#1b2338,#101827 75%)!important;border:1px solid rgba(188,204,237,.18)!important}
+.sh>h2,.sh h2{font-weight:850;letter-spacing:1.1px;color:#f3f5ff}
+.sh .ms{color:#9daec8;line-height:1.55}
+.u2{gap:10px!important}
+.ub,.us{border-radius:16px!important;min-height:72px;padding:12px!important;background:linear-gradient(145deg,rgba(36,48,73,.92),rgba(19,28,46,.96))!important;border:1px solid rgba(174,193,230,.18)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.06)!important}
+.ub{transition:border-color .18s,background .18s}
+.ub.z,.us.z{background:linear-gradient(145deg,rgba(42,38,70,.94),rgba(24,29,49,.97))!important;border-color:rgba(176,157,244,.24)!important}
+.ub .pl{width:27px;height:27px;display:grid;place-items:center;border-radius:9px;background:rgba(151,190,235,.12);color:#c4ddff}
+.ub b{font-size:12px;color:#e8eefb}
+.uc{gap:10px!important;align-items:center}
+.uc .us{flex:1;min-width:0}
+.ua{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:rgba(164,180,222,.1);border:1px solid rgba(174,193,230,.16);color:#c9d7f2}
+.gxRow{display:flex;gap:7px!important;flex-wrap:wrap}
+.gxRow button{flex:1;min-width:48px;min-height:37px;border-radius:11px!important;font-size:11px;font-weight:800;letter-spacing:.3px;background:rgba(255,255,255,.045)!important;border:1px solid rgba(177,194,230,.15)!important;color:#cbd8ef!important}
+.dial{width:min(76vw,280px)!important;height:min(76vw,280px)!important;margin:19px auto 16px!important;position:relative;border-radius:50%;background:radial-gradient(circle at 50% 48%,#202d43 0%,#121d30 61%,#0d1727 100%);border:1px solid rgba(176,197,235,.18);box-shadow:0 14px 35px rgba(0,0,0,.34),inset 0 0 30px rgba(120,160,220,.08)}
+.dial svg{filter:drop-shadow(0 5px 9px rgba(0,0,0,.25))}
+.dial .glow{background:radial-gradient(circle,rgba(132,202,221,.13),rgba(157,143,224,.08) 44%,transparent 70%)!important}
+.dial .dc .p{font-size:27px!important;font-weight:900;color:#f3f5ff!important;text-shadow:0 2px 12px rgba(0,0,0,.3)}
+.dial .dc .c{font-size:9px!important;letter-spacing:1.8px;color:#9eacc6!important}
+.dial .dc .m{font-size:14px!important;font-weight:850;color:#c8baff!important}
+.dial.win{box-shadow:0 0 0 1px rgba(104,211,185,.35),0 0 28px rgba(104,211,185,.13),inset 0 0 30px rgba(104,211,185,.08)}
+.dial.lose{box-shadow:0 0 0 1px rgba(174,185,210,.2),0 14px 35px rgba(0,0,0,.34)}
+#ug{width:100%;min-height:48px;border-radius:14px!important;font-weight:900;letter-spacing:1px}
+#ug:not(:disabled){background:linear-gradient(110deg,#c8baff,#a8c7ed 55%,#8bd2d0)!important;color:#111b2b!important;box-shadow:0 8px 22px rgba(147,174,223,.18)!important}
+#ug:disabled{opacity:.45}
+#um{padding:9px 4px;text-align:center;min-height:26px;font-size:11px;color:#aebbd1}
+#um b{color:#e6d8a9!important}
+@media(max-width:390px){
+ .dial{width:min(72vw,250px)!important;height:min(72vw,250px)!important}
+ .ub,.us{min-height:64px;padding:9px!important}
+ .sd-homecard.sd-upgrader-card:after{right:10px;width:95px;height:95px}
+}
+@media(prefers-reduced-motion:reduce){.ub,.sd-homecard.sd-upgrader-card{transition:none!important}}
+</style>
+
 </body>
 </html>
