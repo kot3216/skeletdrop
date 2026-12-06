@@ -1714,8 +1714,8 @@ l.push([4,{s:Math.max(3,Math.round(c.price*.15))}]);l.push([2,{s:Math.max(8,Math
 function tile(e){if(e.z)return{i:NONE,t:"Пусто"};if(e.n){var g=BY[e.n];return{i:g?g.img:STAR,t:e.n}}return{i:STAR,t:"+"+ns(e.s)+" ⭐"}}
 function lv(e){return e.z?0:e.n?(BY[e.n]?BY[e.n].price:0):e.s}
 function bestGift(w){var r=null,i;for(i=0;i<GIFTS.length;i++)if(GIFTS[i].price<=w&&(!r||GIFTS[i].price>r.price))r=GIFTS[i];return r}
-function paintCases(){var h="";CASES.forEach(function(c,i){var w=c.free?Math.max(0,D.freeAt+DAY-Date.now()):0,gs=cGifts(c).slice(0,4),art="";
-for(var j=0;j<gs.length;j++){var o=j-(gs.length-1)/2;art+='<img src="'+gs[j].img+'" '+fb()+' style="left:calc(50% + '+(o*22)+'px - 22px);transform:rotate('+(o*9)+'deg) scale('+(1-Math.abs(o)*.08).toFixed(2)+');z-index:'+(9-Math.abs(o))+'">'}
+function paintCases(){var h="";CASES.forEach(function(c,i){var w=c.free?Math.max(0,D.freeAt+DAY-Date.now()):0,gs=c.g.map(function(n){return BY[n]}).filter(Boolean).slice(0,5),art="";
+if(gs.length){art+='<img class="gift-center" src="'+gs[0].img+'" alt="'+gs[0].name+'" '+fb()+ '>';for(var j=1;j<gs.length;j++){art+='<img class="gift-side gift-side-'+j+'" src="'+gs[j].img+'" alt="'+gs[j].name+'" '+fb()+ '>'}}
 h+='<div class="case" style="--tc:'+TIER[c.tier]+'" onclick="Vault.view('+i+')"><span class="tr">'+c.tier+'</span><span class="nf">'+cGifts(c).length+' NFT</span><div class="art"><div class="gw"></div><div class="plt"></div><div class="fan">'+art+'</div></div><div class="cft"><h3>'+c.name+'</h3><div class="prc'+(c.free?" free":"")+'" id="cp'+i+'">'+(c.free?(w>0?hms(w):"FREE"):"⭐ "+c.price)+'</div></div></div>'});
 $("cG").innerHTML=h}
 function paintInv(){$("iC").textContent=D.bag.length;
@@ -2733,6 +2733,56 @@ header .bal{color:#fff;text-shadow:0 0 18px rgba(131,200,255,.15)}
  .sd-homecard.sd-upgrader-card:after{right:10px;width:95px;height:95px}
 }
 @media(prefers-reduced-motion:reduce){.ub,.sd-homecard.sd-upgrader-card{transition:none!important}}
+</style>
+
+
+<style id="sd-case-five-sabers-v10">
+/* Upgrader cover: two crossed energy blades, no circular graphic */
+.sd-homecard.sd-upgrader-card:before{content:"";position:absolute;z-index:0;right:3%;top:0;width:54%;height:100%;background:radial-gradient(ellipse at 52% 55%,rgba(79,154,255,.12),transparent 60%),radial-gradient(ellipse at 75% 40%,rgba(255,65,80,.1),transparent 62%);pointer-events:none}
+.sd-homecard.sd-upgrader-card:after{content:none!important;display:none!important}
+.sd-homecard.sd-upgrader-card .sd-card-art.duel{right:8px;width:45%;height:100%;display:block;top:0;transform:none}
+.sd-homecard.sd-upgrader-card .sd-card-art.duel b{display:none}
+.sd-homecard.sd-upgrader-card .sd-card-art.duel i,
+.sd-homecard.sd-upgrader-card .sd-card-art.duel:after{
+ content:"";position:absolute;top:15%;left:49%;width:9px;height:72%;border-radius:9px;
+ transform-origin:50% 88%;border:1px solid rgba(255,255,255,.58);
+}
+.sd-homecard.sd-upgrader-card .sd-card-art.duel i{
+ background:linear-gradient(90deg,#124b9b 0%,#63b9ff 25%,#f2fbff 49%,#78c9ff 67%,#164d9a 100%);
+ transform:rotate(34deg);
+ box-shadow:0 0 5px #8bd3ff,0 0 13px rgba(55,153,255,.9),0 0 28px rgba(55,153,255,.52);
+}
+.sd-homecard.sd-upgrader-card .sd-card-art.duel:after{
+ left:51%;background:linear-gradient(90deg,#8e152b 0%,#ff5368 25%,#fff2f3 49%,#ff7786 67%,#8e152b 100%);
+ transform:rotate(-34deg);
+ box-shadow:0 0 5px #ff9aa5,0 0 13px rgba(255,55,82,.9),0 0 28px rgba(255,55,82,.5);
+}
+.sd-homecard.sd-upgrader-card .sd-card-art.duel i:after,
+.sd-homecard.sd-upgrader-card .sd-card-art.duel i:before{
+ content:"";position:absolute;left:50%;width:20px;height:7px;transform:translateX(-50%);border-radius:3px;background:linear-gradient(180deg,#f4f6ff,#73839e 55%,#26334b);box-shadow:0 2px 4px #0008
+}
+.sd-homecard.sd-upgrader-card .sd-card-art.duel i:after{bottom:-5px}
+.sd-homecard.sd-upgrader-card .sd-card-art.duel i:before{bottom:2px;width:13px;height:4px;background:#b9d8f4}
+.sd-homecard.sd-upgrader-card .sd-card-art.duel:before{
+ content:"";position:absolute;left:50%;top:50%;width:105px;height:105px;transform:translate(-50%,-50%);
+ background:radial-gradient(circle,rgba(255,255,255,.09),transparent 68%);border:0;border-radius:0;box-shadow:none
+}
+/* Five real gifts from each case: one hero in the middle, four around it */
+.case .art{height:118px!important;overflow:visible}
+.case .art .gw{width:138px;height:138px;margin:-69px 0 0 -69px}
+.case .fan{inset:0;animation:none!important}
+.case .fan img{position:absolute;bottom:auto;left:auto;width:39px;height:39px;object-fit:contain;filter:drop-shadow(0 4px 7px rgba(0,0,0,.48)) drop-shadow(0 0 7px color-mix(in srgb,var(--tc) 55%,transparent))}
+.case .fan img.gift-center{left:50%;top:34px;width:57px;height:57px;transform:translateX(-50%);z-index:8;filter:drop-shadow(0 5px 9px rgba(0,0,0,.5)) drop-shadow(0 0 12px color-mix(in srgb,var(--tc) 75%,transparent))}
+.case .fan img.gift-side-1{left:5%;top:50px;transform:rotate(-17deg);z-index:5}
+.case .fan img.gift-side-2{left:27%;top:5px;width:35px;height:35px;transform:rotate(-8deg);z-index:4}
+.case .fan img.gift-side-3{right:27%;top:5px;width:35px;height:35px;transform:rotate(8deg);z-index:4}
+.case .fan img.gift-side-4{right:5%;top:50px;transform:rotate(17deg);z-index:5}
+@media(max-width:390px){
+ .case .art{height:108px!important}
+ .case .fan img{width:34px;height:34px}
+ .case .fan img.gift-center{width:51px;height:51px;top:32px}
+ .case .fan img.gift-side-2,.case .fan img.gift-side-3{width:31px;height:31px}
+}
 </style>
 
 </body>
