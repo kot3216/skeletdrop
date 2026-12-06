@@ -1294,14 +1294,34 @@ input::placeholder{color:#8197b4!important}
 </header>
 <main>
 <div class="view on" id="vMain">
- <div class="sd-hero">
- <div class="sd-hero-top"><span class="sd-kicker"><i></i> DIGITAL LOOT ARENA</span><span class="sd-version">SEASON 01</span></div>
- <div class="sd-title">SKELET<span>DROP</span><b>®</b></div>
- <div class="sd-subtitle">ОТКРЫВАЙ. ИГРАЙ. СОБИРАЙ.</div>
- <div class="sd-hero-bottom"><div class="sd-stat"><strong>✦</strong><span>ВИРТУАЛЬНЫЕ ПОДАРКИ</span></div><div class="sd-stat"><strong>◈</strong><span>МИНИ-ИГРЫ</span></div><div class="sd-stat"><strong>⚡</strong><span>LIVE-РАУНДЫ</span></div></div>
- <div class="sd-orbit sd-orbit-a"></div><div class="sd-orbit sd-orbit-b"></div><div class="sd-cross">✳</div>
+ <div class="sd-hero sd-hero-v3">
+ <div class="sd-hero-copy">
+  <div class="sd-hero-top"><span class="sd-kicker"><i></i> DIGITAL COLLECTIBLES</span><span class="sd-version">S01 / DROP</span></div>
+  <div class="sd-title">SKELET<span>DROP</span><b>®</b></div>
+  <div class="sd-subtitle">ТВОЯ КОЛЛЕКЦИЯ. ТВОЯ ИГРА.</div>
+  <p class="sd-hero-desc">Открывай коллекционные подарки и собирай свою уникальную витрину.</p>
+  <button class="sd-hero-cta" onclick="document.getElementById('cH').scrollIntoView({behavior:'smooth',block:'start'})">СМОТРЕТЬ КЕЙСЫ <span>↗</span></button>
  </div>
- <div class="live rz"><div class="ltg"><span class="dot"></span> LIVE</div><div class="lrw" id="feed"></div></div>
+ <div class="sd-hero-art" aria-hidden="true">
+  <div class="sd-art-orbit sd-art-orbit-one"></div><div class="sd-art-orbit sd-art-orbit-two"></div>
+  <div class="sd-art-glow"></div>
+  <svg class="sd-gift-art" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+   <path d="M43 91 120 51l78 40-78 42L43 91Z" fill="#83C9FF" fill-opacity=".22" stroke="#B7E3FF" stroke-width="2"/>
+   <path d="M43 91v83l77 43v-84L43 91Z" fill="#438FE0" fill-opacity=".55" stroke="#B7E3FF" stroke-width="2"/>
+   <path d="M197 91v83l-77 43v-84l77-42Z" fill="#F07891" fill-opacity=".55" stroke="#FFC2CB" stroke-width="2"/>
+   <path d="M105 116v96l15 8v-84l-15-20Z" fill="#D7EDFF" fill-opacity=".8"/>
+   <path d="M120 136v84l15-8v-96l-15 20Z" fill="#FFB5C3" fill-opacity=".9"/>
+   <path d="M120 53c-35-48-76-24-57 2 11 15 36 20 57 17-6-30-2-54 18-58 24-5 32 20 15 36-11 10-22 16-33 22Z" fill="#FF9EAE" fill-opacity=".88" stroke="#FFD6DE" stroke-width="2"/>
+   <path d="M120 52c-15-29-8-54 12-57" stroke="#FFE5EA" stroke-width="2" stroke-linecap="round"/>
+   <path d="M43 91h154" stroke="#D6EDFF" stroke-opacity=".7" stroke-width="2"/>
+   <path d="m75 108 18 10v39l-18-10v-39Z" fill="#D4EBFF" fill-opacity=".45"/>
+   <circle cx="183" cy="52" r="5" fill="#FFB5C3"/><circle cx="53" cy="48" r="4" fill="#A7D7FF"/>
+   <path d="m184 119 4 9 9 4-9 4-4 9-4-9-9-4 9-4 4-9Z" fill="#FFE2A6"/>
+  </svg>
+  <span class="sd-art-label sd-art-label-top">LIMITED<br>COLLECTION</span><span class="sd-art-label sd-art-label-bottom">✦ 2026</span>
+ </div>
+ <div class="sd-hero-foot"><span><i></i> DIGITAL GIFT WORLD</span><span>DISCOVER YOUR NEXT DROP</span></div>
+</div> <div class="live rz"><div class="ltg"><span class="dot"></span> LIVE</div><div class="lrw" id="feed"></div></div>
  <div class="hub">
   <div class="gc crash rz" onclick="Crash.open()"><div class="spc"></div><div class="stl" id="stl"></div><div class="shoot"></div>
    <div class="crk" id="crk"></div>
@@ -2251,6 +2271,142 @@ input,select,textarea{accent-color:var(--tl2)}::selection{background:rgba(121,18
 </script>
 <style id="sd-premium-hidden-motion">.sd-premium-hidden *,.sd-premium-hidden *::before,.sd-premium-hidden *::after{animation-play-state:paused!important}</style>
 <!-- /SKELETDROP PREMIUM PASS -->
+
+
+
+<style id="sd-full-redesign-v4">
+:root{
+ --bg:#070b15;--bg2:#0b1323;--p1:#111d30;--p2:#182740;
+ --tl:#83c8ff;--tl2:#4b94e8;--tl3:#d8efff;
+ --co:#ff8fa3;--co2:#f16d87;--gd:#ffd58b;--vi:#b6a4ff;
+ --tx:#f5f7ff;--dm:#a6b2c9;--d2:#72819d;
+ --gl:linear-gradient(145deg,rgba(22,37,60,.92),rgba(9,16,30,.94));
+ --gl2:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.018));
+ --gb:1px solid rgba(180,211,255,.16);
+ --gs:0 18px 48px rgba(0,0,0,.48),inset 0 1px 0 rgba(255,255,255,.12);
+ --gs2:0 10px 28px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,255,255,.1)
+}
+html{scroll-behavior:smooth}
+body{
+ background:
+ radial-gradient(ellipse 75% 34% at 0% 0%,rgba(61,132,214,.19),transparent 72%),
+ radial-gradient(ellipse 58% 30% at 100% 13%,rgba(239,109,135,.12),transparent 70%),
+ linear-gradient(180deg,#080e1b 0%,#070b15 52%,#0a1020 100%);
+ color:var(--tx)
+}
+body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.17;background-image:linear-gradient(rgba(150,190,240,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(150,190,240,.07) 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,black,transparent 75%)}
+header{padding:12px max(14px,calc((100vw - 960px)/2));background:rgba(8,14,26,.82);border-bottom:1px solid rgba(177,210,255,.13);backdrop-filter:blur(26px) saturate(170%);box-shadow:0 10px 32px rgba(0,0,0,.28)}
+.me{gap:12px}.aw{width:42px;height:42px}.ava{border-radius:15px!important;border:1px solid rgba(190,220,255,.28);box-shadow:0 0 22px rgba(93,159,235,.2)}
+.cap{font-size:8px;letter-spacing:1.8px;color:#91a4c1}.bal{font-size:16px;font-weight:950}
+.tu{border-radius:13px;padding:11px 16px;background:linear-gradient(120deg,#d9efff,#83c8ff 55%,#579ce9);color:#07172b;box-shadow:0 8px 24px rgba(83,151,224,.24);letter-spacing:.2px}
+main{max-width:1040px;padding:18px 14px 110px}
+.sd-hero-v3{
+ min-height:310px;height:auto;margin:0 0 18px;padding:25px 27px 48px;
+ display:grid;grid-template-columns:minmax(0,1.1fr) minmax(210px,.9fr);align-items:center;
+ overflow:hidden;isolation:isolate;position:relative;border-radius:30px;
+ background:linear-gradient(116deg,#101d32 0%,#142b46 49%,#241a34 100%);
+ border:1px solid rgba(174,211,255,.24);
+ box-shadow:0 24px 65px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.17)
+}
+.sd-hero-v3:before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse at 77% 48%,rgba(94,166,237,.3),transparent 34%),radial-gradient(ellipse at 16% 5%,rgba(255,143,163,.15),transparent 44%),linear-gradient(125deg,transparent 42%,rgba(255,255,255,.045),transparent 76%)}
+.sd-hero-v3:after{content:"";position:absolute;inset:9px;border:1px solid rgba(218,235,255,.09);border-radius:23px;pointer-events:none;z-index:-1}
+.sd-hero-copy{position:relative;z-index:3;min-width:0}
+.sd-hero-top{display:flex;align-items:center;gap:12px;justify-content:flex-start}
+.sd-kicker{font-size:8px;letter-spacing:2px;color:#b9d6f4;font-weight:900}
+.sd-kicker i,.sd-hero-foot i{display:inline-block;width:6px;height:6px;margin-right:6px;border-radius:50%;background:#8ce4ff;box-shadow:0 0 12px #8ce4ff}
+.sd-version{font-size:7px;letter-spacing:1.5px;color:#f6b4c1;border:1px solid rgba(255,166,186,.3);border-radius:20px;padding:5px 8px;background:rgba(255,143,163,.08)}
+.sd-title{margin-top:28px;font-size:clamp(38px,7vw,68px);letter-spacing:-3px;line-height:.88;font-weight:1000;color:#fff;text-shadow:0 8px 32px rgba(0,0,0,.38)}
+.sd-title span{color:#8ed0ff;text-shadow:0 0 32px rgba(112,185,255,.42)}
+.sd-title b{font-size:10px;color:#a9c0db;vertical-align:top;letter-spacing:0}
+.sd-subtitle{margin-top:15px;font-size:9px;letter-spacing:3px;color:#c2d6eb;font-weight:900}
+.sd-hero-desc{max-width:340px;margin:13px 0 16px;color:#a9bdd5;font-size:11px;line-height:1.65}
+.sd-hero-cta{border:1px solid rgba(222,241,255,.55);border-radius:12px;padding:11px 15px;background:linear-gradient(120deg,#e3f4ff,#9bd4ff 55%,#77afea);color:#0a1b31;font-size:9px;font-weight:1000;letter-spacing:1px;box-shadow:0 8px 24px rgba(82,157,231,.28);cursor:pointer}
+.sd-hero-cta span{font-size:14px;margin-left:12px}
+.sd-hero-art{height:220px;position:relative;display:grid;place-items:center;isolation:isolate}
+.sd-art-glow{position:absolute;width:170px;height:170px;border-radius:50%;background:radial-gradient(circle,rgba(112,182,255,.32),rgba(255,143,163,.08) 48%,transparent 72%);filter:blur(8px)}
+.sd-gift-art{width:min(100%,235px);height:auto;position:relative;z-index:2;filter:drop-shadow(0 22px 24px rgba(0,0,0,.38));animation:sdGiftFloat 5s ease-in-out infinite}
+@keyframes sdGiftFloat{0%,100%{transform:translateY(2px) rotate(-3deg)}50%{transform:translateY(-9px) rotate(2deg)}}
+.sd-art-orbit{position:absolute;left:50%;top:50%;width:210px;height:82px;border:1px solid rgba(166,214,255,.27);border-radius:50%;transform:translate(-50%,-50%) rotate(-28deg);box-shadow:0 0 25px rgba(110,180,255,.09)}
+.sd-art-orbit-two{transform:translate(-50%,-50%) rotate(55deg);border-color:rgba(255,158,180,.25)}
+.sd-art-label{position:absolute;z-index:4;font-size:7px;line-height:1.5;letter-spacing:1.5px;font-weight:900;color:#d9eaff}
+.sd-art-label-top{right:0;top:24px;text-align:right}.sd-art-label-bottom{left:4px;bottom:18px;color:#ffc1cd}
+.sd-hero-foot{position:absolute;left:27px;right:27px;bottom:16px;display:flex;justify-content:space-between;gap:10px;color:#8299b7;font-size:7px;letter-spacing:1.5px;font-weight:900}
+.live{padding:9px 12px;border-radius:15px;background:rgba(14,25,43,.84);border:1px solid rgba(166,204,245,.13);box-shadow:0 9px 25px rgba(0,0,0,.2);margin-bottom:17px}
+.ltg{font-size:8px;letter-spacing:1.4px;color:#ff9cad}.dot{background:#ff8fa3;box-shadow:0 0 10px #ff8fa3}
+.tk{background:rgba(255,255,255,.035);border:1px solid rgba(170,204,242,.1);border-radius:11px}
+.hub{gap:12px}
+.gc{border-radius:23px;border:1px solid rgba(190,213,246,.2);box-shadow:0 17px 38px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,255,255,.17);transition:transform .22s,filter .22s}
+.gc.crash{background:linear-gradient(125deg,#102b46,#174c70 58%,#18213f)}
+.gc.upg{background:linear-gradient(125deg,#261d43,#48366f 58%,#18223b)}
+.ph{border-radius:23px;background:linear-gradient(115deg,#321f42,#55375e 48%,#173c55);border:1px solid rgba(230,192,255,.22)}
+.gt b{font-size:20px;letter-spacing:1.6px}.gt small{font-size:9px;color:#c1d3e9}
+.bc{border-radius:8px!important;letter-spacing:1px}
+h2{font-size:18px;letter-spacing:-.3px;margin:25px 0 12px;color:#f1f5ff}
+h2:before{width:4px;height:19px;border-radius:5px;background:linear-gradient(#ff9bad,#83c8ff);box-shadow:0 0 13px rgba(131,200,255,.4)}
+h2 em{font-size:9px;color:#b5c8e3;background:rgba(131,200,255,.1);border:1px solid rgba(131,200,255,.17)}
+.cases{gap:12px}
+.case{min-height:174px;padding:12px;border-radius:22px;background:linear-gradient(150deg,rgba(23,39,62,.96),rgba(10,18,33,.96)),radial-gradient(120% 92% at 50% 4%,color-mix(in srgb,var(--tc) 26%,transparent),transparent 66%);border:1px solid color-mix(in srgb,var(--tc) 30%,rgba(190,216,255,.16));box-shadow:0 13px 30px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.13);transition:transform .2s,box-shadow .2s}
+.art{height:112px}.art .gw{width:124px;height:124px;margin:-62px 0 0 -62px}
+.fan img{width:51px;height:51px;filter:drop-shadow(0 7px 9px rgba(0,0,0,.35))}
+.cft{padding:10px 1px 1px}.cft h3{font-size:13px;letter-spacing:.1px}
+.prc{font-size:12px;border-radius:10px;padding:6px 9px;background:rgba(255,255,255,.055);border-color:rgba(255,255,255,.13)}
+.tr,.nf{font-size:7px;letter-spacing:.6px;padding:5px 8px;border-radius:8px}
+.shelf{gap:11px}
+.it{border-radius:17px;padding:9px;background:linear-gradient(145deg,rgba(25,40,63,.92),rgba(10,17,31,.96));border:1px solid rgba(175,207,245,.13);box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.it img{height:66px}.it h3{font-size:10px}
+.act{border-radius:12px}
+.dock{background:rgba(8,14,27,.9);border-top:1px solid rgba(177,210,255,.14);box-shadow:0 -12px 34px rgba(0,0,0,.4);backdrop-filter:blur(28px) saturate(180%)}
+.dock button{color:#8497b6;letter-spacing:.2px}
+.dock button.on{color:#07182c;background:linear-gradient(120deg,#d9efff,#83c8ff 60%,#579ce9);box-shadow:0 6px 20px rgba(83,151,224,.25)}
+.back{border-radius:12px!important}
+.fhero,.sub,.stp,.ftab>div{border-radius:18px!important;border:1px solid rgba(177,210,255,.13)!important;background:linear-gradient(145deg,rgba(21,36,58,.94),rgba(9,16,30,.95))!important}
+@media(min-width:720px){
+ main{padding:24px 22px 115px}
+ .sd-hero-v3{min-height:340px;padding:30px 36px 50px}
+ .sd-hero-art{height:260px}
+ .sd-gift-art{width:270px}
+ .sd-art-orbit{width:250px;height:100px}
+ .hub{grid-template-columns:1fr 1fr}
+ .gc{grid-column:span 1;height:180px}
+ .ph{grid-column:span 2;min-height:145px}
+ .cases{grid-template-columns:repeat(3,1fr)}
+ .shelf{grid-template-columns:repeat(5,1fr)}
+}
+@media(max-width:560px){
+ main{padding:11px 10px 104px}
+ .sd-hero-v3{min-height:300px;padding:18px 17px 48px;grid-template-columns:minmax(0,1.12fr) minmax(112px,.88fr);border-radius:24px}
+ .sd-hero-top{gap:6px;flex-wrap:wrap}
+ .sd-kicker{font-size:6.5px;letter-spacing:1.1px}
+ .sd-version{font-size:6px;padding:4px 6px}
+ .sd-title{font-size:clamp(31px,8vw,43px);letter-spacing:-2px;margin-top:22px}
+ .sd-subtitle{font-size:7px;letter-spacing:1.6px}
+ .sd-hero-desc{font-size:9px;line-height:1.5;margin:10px 0 13px}
+ .sd-hero-cta{font-size:7px;padding:10px 9px;letter-spacing:.5px}
+ .sd-hero-cta span{margin-left:5px}
+ .sd-hero-art{height:170px;margin-right:-13px}
+ .sd-gift-art{width:150px}
+ .sd-art-orbit{width:140px;height:55px}
+ .sd-art-label{font-size:5px}.sd-art-label-top{right:0;top:17px}
+ .sd-hero-foot{left:17px;right:17px;font-size:5.5px;letter-spacing:.8px}
+ .gc{height:145px}.gt b{font-size:17px}
+ .cases{gap:9px}.case{min-height:158px;padding:8px}
+ .art{height:98px}.fan img{width:44px;height:44px}
+ .cft h3{font-size:11px}.prc{font-size:10px;padding:5px 6px}
+ .shelf{gap:8px}
+}
+@media(max-width:370px){
+ .sd-hero-v3{grid-template-columns:1fr;min-height:340px}
+ .sd-hero-art{position:absolute;right:0;top:65px;width:46%;opacity:.58}
+ .sd-hero-copy{max-width:75%}
+ .sd-hero-foot{font-size:5px}
+}
+@media(hover:hover) and (pointer:fine){
+ .case:hover{transform:translateY(-4px);box-shadow:0 20px 38px rgba(0,0,0,.4),0 0 0 1px color-mix(in srgb,var(--tc) 30%,transparent)}
+ .gc:hover,.ph:hover{transform:translateY(-3px);filter:brightness(1.08)}
+ .dock button:hover{background:rgba(131,200,255,.09)}
+}
+@media(prefers-reduced-motion:reduce){.sd-gift-art{animation:none!important}}
+</style>
 
 </body>
 </html>
