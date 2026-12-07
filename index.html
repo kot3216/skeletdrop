@@ -1581,6 +1581,20 @@ main{max-width:760px!important;margin:0 auto!important;padding:12px 18px 125px!i
 #vMain .eg-crash-card .rocket-slot .rin{position:absolute;right:20%;top:50%;width:76px;height:148px;transform:translateY(-50%) rotate(38deg)!important;filter:drop-shadow(0 0 12px rgba(45,212,191,.32)) drop-shadow(0 8px 14px rgba(0,0,0,.65))}
 #vMain .eg-crash-card .rocket-slot svg{width:100%;height:100%;overflow:visible}
 </style>
+
+<style id="zg-fix-hub-upgrader-and-case-cover">
+/* Fix Hub opening: swordSvg is defined before Hub.open uses it. */
+/* Return the detailed original Jedi/Sith-style crossed lightsabers. */
+#vMain .eg-upgrader-main{background:linear-gradient(112deg,#101a2a,#15283d 65%,#1b2e47)!important}
+#vMain .eg-upgrader-main:before{background:linear-gradient(100deg,rgba(7,15,27,.98),rgba(10,22,37,.78) 43%,rgba(20,38,58,.1))!important}
+#vMain .eg-upgrader-main .eg-sabers{position:absolute;right:1%;top:0;width:49%;height:100%;display:grid;place-items:center;z-index:1}
+#vMain .eg-upgrader-main .zg-crossed-swords{width:100%;height:94%;max-height:166px;overflow:visible;filter:drop-shadow(0 8px 12px rgba(0,0,0,.42))}
+#vMain .eg-upgrader-main .eg-copy{max-width:57%}
+#vMain .eg-cases .eg-gifts div{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;transform:none!important;min-width:30%!important}
+#vMain .eg-cases .eg-gifts div:nth-child(2){background:transparent!important;border:0!important;box-shadow:none!important;transform:none!important}
+#vMain .eg-cases .eg-gifts img{filter:drop-shadow(0 7px 9px rgba(0,0,0,.62))!important}
+@media(max-width:430px){#vMain .eg-upgrader-main .eg-sabers{width:48%;right:1%}#vMain .eg-upgrader-main .zg-crossed-swords{max-height:145px}}
+</style>
 </head>
 <body>
 <div id="loader"><div class="lglow"></div><div class="lring"></div>
@@ -1621,9 +1635,43 @@ main{max-width:760px!important;margin:0 auto!important;padding:12px 18px 125px!i
   <div class="eg-copy"><div class="eg-pills"><span class="eg-new">✦ 5 РЕЖИМОВ</span><span class="eg-online">♟ <b>67</b> играют</span></div><strong>МИНИ ИГРЫ</strong><small>Краш · Апгрейд · Плинко · Мины · Слоты</small></div>
   <div class="eg-mini-art"><span class="eg-mult m1">×1.67</span><svg viewBox="0 0 230 160" role="img" aria-label="Ракета"><g transform="translate(112 78) rotate(35)"><path d="M0 -65 C24 -45 32 -8 24 30 L0 50 -24 30 C-32 -8 -24 -45 0 -65Z" fill="#d9e7ed" stroke="#9aabb9" stroke-width="4"/><path d="M0 -58 C15 -38 19 -7 15 17 L0 32 -15 17 C-19 -7 -15 -38 0 -58Z" fill="#527da6"/><circle cy="-23" r="14" fill="#153b65" stroke="#e9f5ff" stroke-width="5"/><path d="M-22 14 -49 42 -24 38 M22 14 49 42 24 38" fill="#e95c48" stroke="#a52f2a" stroke-width="4"/><path d="M-9 49 0 82 9 49Z" fill="#ffbd45"/><path d="M-5 51 0 77 5 51Z" fill="#ff6b2f"/></g></svg><span class="eg-mult m2">×1.57</span><span class="eg-mult m3">×2.71</span><div class="eg-dots"><i></i><i></i><i></i><i></i><i></i></div></div>
  </button>
- <button class="eg-card eg-pvp" onclick="toast('PVP-режим пока не подключён')">
-  <div class="eg-copy"><div class="eg-pills"><span class="eg-darkpill">★ НА ЗВЁЗДЫ</span><span class="eg-online">♟ <b>14</b> играют</span></div><strong>PVP ИГРЫ</strong><small>Дуэль 1 на 1 на звёзды</small></div>
-  <div class="eg-sabers"><span class="blue">⚔</span><b>VS</b><span class="red">⚔</span></div>
+ <button class="eg-card eg-pvp eg-upgrader-main" onclick="Up.open()">
+  <div class="eg-copy"><div class="eg-pills"><span class="eg-darkpill">✦ УЛУЧШЕНИЕ ПОДАРКОВ</span><span class="eg-online">♟ <b>14</b> онлайн</span></div><strong>UPGRADER</strong><small>Преобразуй подарок в более ценный</small></div>
+  <div class="eg-sabers"><svg class="zg-crossed-swords" viewBox="0 0 260 190" role="img" aria-label="Скрещённые красный и синий световые мечи">
+<defs>
+ <linearGradient id="zgBlueBlade" x1="0" x2="1"><stop stop-color="#1b68bb"/><stop offset=".38" stop-color="#9de9ff"/><stop offset=".52" stop-color="#fff"/><stop offset=".68" stop-color="#80dfff"/><stop offset="1" stop-color="#1b68bb"/></linearGradient>
+ <linearGradient id="zgRedBlade" x1="0" x2="1"><stop stop-color="#9f253d"/><stop offset=".38" stop-color="#ff9ca7"/><stop offset=".52" stop-color="#fff"/><stop offset=".68" stop-color="#ff8294"/><stop offset="1" stop-color="#9f253d"/></linearGradient>
+ <linearGradient id="zgSteel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4f7ff"/><stop offset=".24" stop-color="#788ca8"/><stop offset=".5" stop-color="#e7eef8"/><stop offset=".78" stop-color="#526780"/><stop offset="1" stop-color="#d8e4f2"/></linearGradient>
+ <linearGradient id="zgGrip" x1="0" x2="1"><stop stop-color="#111c2b"/><stop offset=".5" stop-color="#53657b"/><stop offset="1" stop-color="#172437"/></linearGradient>
+ <filter id="zgBlueGlow" x="-100%" y="-30%" width="300%" height="160%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="zgRedGlow" x="-100%" y="-30%" width="300%" height="160%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g transform="translate(130 95) rotate(-43)">
+ <path d="M0 -84 Q0 -92 4 -98 Q8 -92 8 -84 L8 35 Q4 42 0 35Z" fill="#c5f4ff" opacity=".35" filter="url(#zgBlueGlow)"/>
+ <path d="M3 -99 L7 -87 L7 35 Q4 41 1 35 L1 -87Z" fill="url(#zgBlueBlade)" stroke="#d9f8ff" stroke-width="1"/>
+ <path d="M4 -91 L4 30" stroke="#fff" stroke-width="1.4" opacity=".9"/>
+ <rect x="-3" y="34" width="14" height="9" rx="3" fill="url(#zgSteel)" stroke="#e5f2ff"/>
+ <path d="M-22 42 Q-18 38 -10 39 L18 39 Q25 40 26 45 L22 51 L-20 51Z" fill="url(#zgSteel)" stroke="#dce8f7" stroke-width="1.5"/>
+ <path d="M-18 44 H21 M-15 48 H18" stroke="#455a73" stroke-width="1.4"/>
+ <rect x="-7" y="50" width="15" height="42" rx="4" fill="url(#zgGrip)" stroke="#a9bdd2" stroke-width="1.3"/>
+ <path d="M-6 57 L7 63 M-6 67 L7 73 M-6 77 L7 83" stroke="#b8c8d9" stroke-width="2" opacity=".85"/>
+ <rect x="-8" y="88" width="17" height="7" rx="2" fill="url(#zgSteel)"/>
+ <path d="M-4 94 L0 103 L5 94Z" fill="#8ea4bd" stroke="#e6f1fc"/>
+</g>
+<g transform="translate(130 95) rotate(43)">
+ <path d="M0 -84 Q0 -92 4 -98 Q8 -92 8 -84 L8 35 Q4 42 0 35Z" fill="#ffc0c8" opacity=".35" filter="url(#zgRedGlow)"/>
+ <path d="M3 -99 L7 -87 L7 35 Q4 41 1 35 L1 -87Z" fill="url(#zgRedBlade)" stroke="#ffe1e5" stroke-width="1"/>
+ <path d="M4 -91 L4 30" stroke="#fff" stroke-width="1.4" opacity=".9"/>
+ <rect x="-3" y="34" width="14" height="9" rx="3" fill="url(#zgSteel)" stroke="#fff0f1"/>
+ <path d="M-22 42 Q-18 38 -10 39 L18 39 Q25 40 26 45 L22 51 L-20 51Z" fill="url(#zgSteel)" stroke="#f6dce2" stroke-width="1.5"/>
+ <path d="M-18 44 H21 M-15 48 H18" stroke="#674a5a" stroke-width="1.4"/>
+ <rect x="-7" y="50" width="15" height="42" rx="4" fill="url(#zgGrip)" stroke="#d8aeb7" stroke-width="1.3"/>
+ <path d="M-6 57 L7 63 M-6 67 L7 73 M-6 77 L7 83" stroke="#e7c6cd" stroke-width="2" opacity=".85"/>
+ <rect x="-8" y="88" width="17" height="7" rx="2" fill="url(#zgSteel)"/>
+ <path d="M-4 94 L0 103 L5 94Z" fill="#8ea4bd" stroke="#fff0f1"/>
+</g>
+<circle cx="130" cy="95" r="5" fill="#f3f7ff" stroke="#aebdd0" stroke-width="2"/>
+</svg></div>
  </button>
 <div class="hub sd-legacy-hub" aria-hidden="true">
   <div class="gc crash rz" onclick="Crash.open()"><div class="spc"></div><div class="stl" id="stl"></div><div class="shoot"></div><div class="crk" id="crk"></div><span class="mc" id="mc0">×2</span><span class="mc" id="mc1">×5</span><span class="mc" id="mc2">×3</span><span class="mc" id="mc3">×7</span><div class="gl"></div><div class="sk"></div><div class="frr"></div><span class="bc hit">ХИТ</span><div class="gt"><b>CRASH ›</b><small id="cov">Раунды нон-стоп</small></div></div>
@@ -1914,6 +1962,41 @@ var h='<div class="pkv">';
 pegs.forEach(function(p){
  h+='<span class="pg'+(p[2]?" hit":"")+'" style="left:'+p[0]+'%;top:'+p[1]+'%'+(p[2]?";animation-delay:"+p[2]+"s":"")+'"></span>'});
 return h+'<span class="pball"></span><span class="pbin lo" style="left:2%;width:29%">×0.5</span><span class="pbin lo" style="left:35.5%;width:29%">×1.7</span><span class="pbin hot" style="left:69%;width:29%">×9</span></div>'}
+var swordSvg=`<svg class="zg-crossed-swords" viewBox="0 0 260 190" role="img" aria-label="Скрещённые красный и синий световые мечи">
+<defs>
+ <linearGradient id="zgBlueBlade" x1="0" x2="1"><stop stop-color="#1b68bb"/><stop offset=".38" stop-color="#9de9ff"/><stop offset=".52" stop-color="#fff"/><stop offset=".68" stop-color="#80dfff"/><stop offset="1" stop-color="#1b68bb"/></linearGradient>
+ <linearGradient id="zgRedBlade" x1="0" x2="1"><stop stop-color="#9f253d"/><stop offset=".38" stop-color="#ff9ca7"/><stop offset=".52" stop-color="#fff"/><stop offset=".68" stop-color="#ff8294"/><stop offset="1" stop-color="#9f253d"/></linearGradient>
+ <linearGradient id="zgSteel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4f7ff"/><stop offset=".24" stop-color="#788ca8"/><stop offset=".5" stop-color="#e7eef8"/><stop offset=".78" stop-color="#526780"/><stop offset="1" stop-color="#d8e4f2"/></linearGradient>
+ <linearGradient id="zgGrip" x1="0" x2="1"><stop stop-color="#111c2b"/><stop offset=".5" stop-color="#53657b"/><stop offset="1" stop-color="#172437"/></linearGradient>
+ <filter id="zgBlueGlow" x="-100%" y="-30%" width="300%" height="160%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="zgRedGlow" x="-100%" y="-30%" width="300%" height="160%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g transform="translate(130 95) rotate(-43)">
+ <path d="M0 -84 Q0 -92 4 -98 Q8 -92 8 -84 L8 35 Q4 42 0 35Z" fill="#c5f4ff" opacity=".35" filter="url(#zgBlueGlow)"/>
+ <path d="M3 -99 L7 -87 L7 35 Q4 41 1 35 L1 -87Z" fill="url(#zgBlueBlade)" stroke="#d9f8ff" stroke-width="1"/>
+ <path d="M4 -91 L4 30" stroke="#fff" stroke-width="1.4" opacity=".9"/>
+ <rect x="-3" y="34" width="14" height="9" rx="3" fill="url(#zgSteel)" stroke="#e5f2ff"/>
+ <path d="M-22 42 Q-18 38 -10 39 L18 39 Q25 40 26 45 L22 51 L-20 51Z" fill="url(#zgSteel)" stroke="#dce8f7" stroke-width="1.5"/>
+ <path d="M-18 44 H21 M-15 48 H18" stroke="#455a73" stroke-width="1.4"/>
+ <rect x="-7" y="50" width="15" height="42" rx="4" fill="url(#zgGrip)" stroke="#a9bdd2" stroke-width="1.3"/>
+ <path d="M-6 57 L7 63 M-6 67 L7 73 M-6 77 L7 83" stroke="#b8c8d9" stroke-width="2" opacity=".85"/>
+ <rect x="-8" y="88" width="17" height="7" rx="2" fill="url(#zgSteel)"/>
+ <path d="M-4 94 L0 103 L5 94Z" fill="#8ea4bd" stroke="#e6f1fc"/>
+</g>
+<g transform="translate(130 95) rotate(43)">
+ <path d="M0 -84 Q0 -92 4 -98 Q8 -92 8 -84 L8 35 Q4 42 0 35Z" fill="#ffc0c8" opacity=".35" filter="url(#zgRedGlow)"/>
+ <path d="M3 -99 L7 -87 L7 35 Q4 41 1 35 L1 -87Z" fill="url(#zgRedBlade)" stroke="#ffe1e5" stroke-width="1"/>
+ <path d="M4 -91 L4 30" stroke="#fff" stroke-width="1.4" opacity=".9"/>
+ <rect x="-3" y="34" width="14" height="9" rx="3" fill="url(#zgSteel)" stroke="#fff0f1"/>
+ <path d="M-22 42 Q-18 38 -10 39 L18 39 Q25 40 26 45 L22 51 L-20 51Z" fill="url(#zgSteel)" stroke="#f6dce2" stroke-width="1.5"/>
+ <path d="M-18 44 H21 M-15 48 H18" stroke="#674a5a" stroke-width="1.4"/>
+ <rect x="-7" y="50" width="15" height="42" rx="4" fill="url(#zgGrip)" stroke="#d8aeb7" stroke-width="1.3"/>
+ <path d="M-6 57 L7 63 M-6 67 L7 73 M-6 77 L7 83" stroke="#e7c6cd" stroke-width="2" opacity=".85"/>
+ <rect x="-8" y="88" width="17" height="7" rx="2" fill="url(#zgSteel)"/>
+ <path d="M-4 94 L0 103 L5 94Z" fill="#8ea4bd" stroke="#fff0f1"/>
+</g>
+<circle cx="130" cy="95" r="5" fill="#f3f7ff" stroke="#aebdd0" stroke-width="2"/>
+</svg>`;
 var Hub={open:function(){stop();
 var mines="",dl=[.1,.5,.9,1.3,.3,.7,1.1,1.5,.4,.8,1.2,1.6,.2,.6,1.0],em=["💎","💎","💣","💎","💎","💎","💎","💣","💎","💎","💎","💎","💎","💣","💎"];
 for(var i=0;i<15;i++)mines+='<span class="xt"><i style="animation-delay:'+dl[i]+'s">'+em[i]+'</i></span>';
