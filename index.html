@@ -3110,5 +3110,171 @@ header{
 .lsk img{display:block;width:100%;height:100%;object-fit:contain;border-radius:18px;filter:drop-shadow(0 8px 18px rgba(0,0,0,.45));animation:lfloat 3.4s ease-in-out infinite}
 </style>
 
+
+<style id="zeragift-cover-redesign-2026">
+/* ZeraGift home cover art refresh — CSS only, no markup or game logic changes */
+#vMain .eg-card{
+ height:204px!important;min-height:204px!important;padding:22px!important;
+ border:1px solid rgba(235,190,112,.24)!important;border-radius:25px!important;
+ background:#15120f!important;isolation:isolate;
+ box-shadow:0 16px 34px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,239,205,.13)!important;
+ transition:transform .2s ease,filter .2s ease;
+}
+#vMain .eg-card:active{transform:scale(.988)}
+#vMain .eg-card:before{
+ content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+ background:linear-gradient(105deg,rgba(12,10,9,.97) 0%,rgba(17,13,11,.91) 38%,rgba(17,13,11,.12) 100%);
+}
+#vMain .eg-card:after{
+ content:"";position:absolute;inset:8px;border:1px solid rgba(255,226,175,.09);
+ border-radius:19px;pointer-events:none;z-index:4;
+}
+#vMain .eg-copy{max-width:57%;z-index:5}
+#vMain .eg-pills{gap:6px;margin-bottom:15px}
+#vMain .eg-new,#vMain .eg-darkpill,#vMain .eg-online{
+ min-height:25px;padding:0 9px;font-size:9px;letter-spacing:.55px;
+ border-radius:9px;box-shadow:inset 0 1px rgba(255,255,255,.18)
+}
+#vMain .eg-new{background:linear-gradient(135deg,#ffe6a8,#d69a39);color:#30200b}
+#vMain .eg-darkpill{background:rgba(238,184,91,.12);border:1px solid rgba(238,184,91,.28);color:#f4d59a}
+#vMain .eg-online{min-height:25px;background:rgba(27,37,29,.78);border:1px solid rgba(116,171,112,.28);color:#a6d59d}
+#vMain .eg-online b{font-size:10px}
+#vMain .eg-copy strong{font-size:clamp(27px,6vw,39px);letter-spacing:1.2px;margin-bottom:8px;text-shadow:0 3px 18px #000}
+#vMain .eg-copy small{font-size:11px;line-height:1.4;color:#c1b6a7;max-width:100%}
+/* CASES — premium display plinths for the actual Telegram gift images */
+#vMain .eg-cases{
+ background:radial-gradient(ellipse at 78% 50%,rgba(206,151,67,.23),transparent 42%),linear-gradient(115deg,#17120d,#282016 68%,#18120e)!important;
+}
+#vMain .eg-cases:after{border-color:rgba(236,190,111,.18)!important}
+#vMain .eg-gifts{
+ right:15px;top:22px;bottom:20px;width:53%;gap:8px;overflow:visible;
+ align-items:center;justify-content:center;perspective:700px;
+}
+#vMain .eg-gifts div{
+ position:relative;height:132px;min-width:29%;border-radius:15px;
+ border:1px solid rgba(244,202,129,.34);
+ background:linear-gradient(145deg,rgba(255,239,205,.16),rgba(58,39,20,.72) 45%,rgba(17,14,12,.94));
+ box-shadow:0 13px 22px rgba(0,0,0,.46),inset 0 1px rgba(255,255,255,.24),0 0 22px rgba(220,164,77,.13);
+ transform:rotateY(-12deg) rotateZ(-5deg) translateY(8px);
+}
+#vMain .eg-gifts div:nth-child(2){
+ height:153px;min-width:34%;z-index:2;transform:translateY(-4px) scale(1.04);
+ border-color:rgba(255,222,157,.62);
+ background:linear-gradient(145deg,rgba(255,229,177,.23),rgba(90,58,25,.82) 48%,rgba(24,17,12,.96));
+ box-shadow:0 17px 28px #0008,inset 0 1px #fff5,0 0 28px rgba(239,184,91,.28);
+}
+#vMain .eg-gifts div:nth-child(3){transform:rotateY(12deg) rotateZ(5deg) translateY(8px)}
+#vMain .eg-gifts div:before{
+ content:"";position:absolute;inset:6px;border-radius:10px;border:1px solid rgba(255,224,170,.12);pointer-events:none
+}
+#vMain .eg-gifts img{width:91%;height:91%;filter:drop-shadow(0 8px 9px #000b) drop-shadow(0 0 7px rgba(255,205,120,.25))}
+#vMain .eg-cases:before{background:linear-gradient(105deg,rgba(15,11,8,.98),rgba(20,14,9,.85) 39%,rgba(18,13,9,.05) 100%),radial-gradient(circle at 79% 55%,rgba(255,198,103,.19),transparent 45%)}
+/* ARENA — dark tournament stage, not a four-colour collage */
+#vMain .eg-arena{
+ background:radial-gradient(ellipse at 78% 53%,rgba(185,72,48,.25),transparent 39%),linear-gradient(115deg,#17100f,#251411 58%,#120f12)!important;
+}
+#vMain .eg-arena:before{
+ background:linear-gradient(105deg,rgba(15,10,10,.98),rgba(20,11,11,.87) 40%,rgba(17,10,11,.13) 100%),
+ radial-gradient(circle at 78% 50%,rgba(232,93,55,.22),transparent 48%)!important
+}
+#vMain .eg-arena-art{
+ right:3%;top:10%;bottom:10%;width:48%;clip-path:none!important;
+ border:1px solid rgba(236,166,102,.3);border-radius:50%;
+ background:radial-gradient(circle at 50% 50%,#3b1d18 0 14%,#a44b2b 15% 17%,#211514 18% 35%,#a86a3b 36% 37%,#211512 38% 61%,rgba(177,103,55,.55) 62% 63%,transparent 64%)!important;
+ box-shadow:0 0 28px rgba(206,91,52,.2),inset 0 0 24px rgba(0,0,0,.8);
+ display:block!important;transform:rotate(-12deg)
+}
+#vMain .eg-arena-art:before{
+ content:"";position:absolute;inset:13%;border:1px solid rgba(255,204,132,.3);border-radius:50%;
+ box-shadow:0 0 0 12px rgba(255,180,100,.035),0 0 0 25px rgba(255,180,100,.025)
+}
+#vMain .eg-arena-art:after{
+ content:"";position:absolute;left:50%;top:50%;width:78%;height:2px;
+ background:linear-gradient(90deg,transparent,#f8d18b,#fff2d2,#f8d18b,transparent);
+ transform:translate(-50%,-50%) rotate(-32deg);box-shadow:0 0 12px #f5b56b
+}
+#vMain .eg-arena-art i{
+ position:absolute;width:34px;height:34px;border-radius:50%;font-size:0!important;
+ border:1px solid rgba(255,236,196,.62);
+ background:radial-gradient(circle at 32% 27%,#fff0c9 0 5%,#e3ad64 18%,#87472c 54%,#261512 78%);
+ box-shadow:0 8px 15px #000b,0 0 17px rgba(229,146,83,.28),inset 0 2px 4px #fff7;
+}
+#vMain .eg-arena-art i:nth-child(1){left:18%;top:17%}
+#vMain .eg-arena-art i:nth-child(2){right:13%;top:19%;width:27px;height:27px}
+#vMain .eg-arena-art i:nth-child(3){left:26%;bottom:13%;width:24px;height:24px}
+#vMain .eg-arena-art i:nth-child(4){right:15%;bottom:13%;width:36px;height:36px}
+/* MINI GAMES — make the rocket feel like a polished game illustration */
+#vMain .eg-mini{
+ background:radial-gradient(ellipse at 78% 52%,rgba(74,139,192,.25),transparent 44%),linear-gradient(115deg,#11151c,#172432 62%,#111820)!important;
+}
+#vMain .eg-mini:before{
+ background:linear-gradient(105deg,rgba(12,15,20,.98),rgba(12,18,25,.86) 40%,rgba(10,18,26,.08) 100%),
+ radial-gradient(circle at 76% 50%,rgba(104,178,226,.19),transparent 48%)!important
+}
+#vMain .eg-mini-art{right:3%;width:49%;height:100%;filter:drop-shadow(0 15px 16px rgba(0,0,0,.45))}
+#vMain .eg-mini-art:before{
+ content:"";position:absolute;width:148px;height:148px;border-radius:50%;
+ border:1px solid rgba(150,206,241,.23);box-shadow:0 0 0 12px rgba(127,192,234,.035),0 0 0 25px rgba(127,192,234,.025);
+ background:radial-gradient(circle,rgba(95,163,211,.15),transparent 68%)
+}
+#vMain .eg-mini-art svg{position:relative;z-index:1;width:96%;height:93%;filter:drop-shadow(0 0 12px rgba(92,176,230,.3)) drop-shadow(0 12px 12px #000b);transform:rotate(-10deg) scale(1.04)}
+#vMain .eg-mult{padding:5px 8px;border-radius:8px;background:linear-gradient(135deg,#ffe3a0,#bd812d);color:#2b1c0c;border:1px solid #fff5;box-shadow:0 5px 14px #0008;font-size:10px}
+#vMain .eg-mult.m1{top:14px;left:0}
+#vMain .eg-mult.m2{right:0;top:58%}
+#vMain .eg-mult.m3{left:0;bottom:25px}
+#vMain .eg-dots{left:42%;bottom:13px;gap:12px}
+#vMain .eg-dots i{width:5px;height:5px;background:#65798a}
+#vMain .eg-dots i:first-child{background:#eec078;box-shadow:0 0 9px #eec078}
+/* PVP — crossed energy blades built from clean shapes, no emoji swords */
+#vMain .eg-pvp{
+ background:radial-gradient(ellipse at 77% 52%,rgba(137,79,47,.22),transparent 44%),linear-gradient(115deg,#17110f,#211b20 62%,#11141b)!important;
+}
+#vMain .eg-pvp:before{
+ background:linear-gradient(105deg,rgba(15,11,10,.98),rgba(18,13,15,.87) 40%,rgba(10,14,20,.08) 100%),
+ radial-gradient(circle at 76% 50%,rgba(201,152,93,.17),transparent 48%)!important
+}
+#vMain .eg-sabers{right:4%;width:49%;height:100%;justify-content:center;gap:9px;z-index:2}
+#vMain .eg-sabers span{
+ position:relative;display:block;width:17px;height:132px;font-size:0!important;
+ transform:rotate(-34deg);border-radius:9px;
+ background:linear-gradient(90deg,#4e91c4,#d7f2ff 35%,#fff 50%,#9bd8ff 67%,#285e94);
+ border:1px solid rgba(220,243,255,.8);
+ box-shadow:0 0 7px #7bcaff,0 0 18px rgba(63,160,255,.75),0 0 36px rgba(63,160,255,.36);
+}
+#vMain .eg-sabers span:after{
+ content:"";position:absolute;bottom:-17px;left:50%;width:24px;height:30px;transform:translateX(-50%);
+ border-radius:5px;background:linear-gradient(90deg,#302a28,#b5a99a 40%,#5b5149 70%,#211c1a);
+ border:1px solid #d5c6b4;box-shadow:0 4px 7px #000b
+}
+#vMain .eg-sabers span.red{
+ transform:rotate(34deg);background:linear-gradient(90deg,#9b3d2c,#ffd0b8 35%,#fff 50%,#ff9c77 67%,#852d24);
+ box-shadow:0 0 7px #ff9b79,0 0 18px rgba(255,105,66,.75),0 0 36px rgba(255,105,66,.36)
+}
+#vMain .eg-sabers b{
+ position:relative;z-index:3;font-size:18px;letter-spacing:2px;color:#f5d69d;
+ text-shadow:0 0 12px rgba(239,179,95,.65);padding:9px;border-radius:50%;
+ background:rgba(22,17,15,.78);border:1px solid rgba(239,193,124,.3)
+}
+@media(max-width:430px){
+ #vMain .eg-card{height:184px!important;min-height:184px!important;padding:16px!important}
+ #vMain .eg-copy{max-width:59%}
+ #vMain .eg-copy strong{font-size:clamp(23px,6vw,31px)}
+ #vMain .eg-copy small{font-size:10px}
+ #vMain .eg-pills{gap:4px;margin-bottom:12px}
+ #vMain .eg-new,#vMain .eg-darkpill,#vMain .eg-online{font-size:8px;padding:0 7px}
+ #vMain .eg-gifts{right:7px;width:51%;gap:4px}
+ #vMain .eg-gifts div{height:112px;min-width:29%}
+ #vMain .eg-gifts div:nth-child(2){height:128px}
+ #vMain .eg-arena-art{right:1%;width:45%;top:13%;bottom:13%}
+ #vMain .eg-arena-art i{width:27px;height:27px}
+ #vMain .eg-mini-art{right:0;width:46%}
+ #vMain .eg-mini-art:before{width:116px;height:116px}
+ #vMain .eg-sabers{right:2%;width:44%;gap:5px}
+ #vMain .eg-sabers span{height:112px;width:13px}
+ #vMain .eg-sabers b{font-size:14px;padding:7px}
+}
+@media(prefers-reduced-motion:reduce){#vMain .eg-card{transition:none!important}}
+</style>
+
 </body>
 </html>
