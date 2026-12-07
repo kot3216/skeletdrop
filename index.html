@@ -1612,7 +1612,41 @@ main{max-width:760px!important;margin:0 auto!important;padding:12px 18px 125px!i
  </button>
  <button class="eg-card eg-pvp" onclick="toast('PVP-режим пока не подключён')">
   <div class="eg-copy"><div class="eg-pills"><span class="eg-darkpill">★ НА ЗВЁЗДЫ</span><span class="eg-online">♟ <b>14</b> играют</span></div><strong>PVP ИГРЫ</strong><small>Дуэль 1 на 1 на звёзды</small></div>
-  <div class="eg-sabers"><span class="blue">⚔</span><b>VS</b><span class="red">⚔</span></div>
+  <div class="eg-sabers"><svg class="zg-crossed-swords" viewBox="0 0 260 190" role="img" aria-label="Скрещённые красный и синий световые мечи">
+<defs>
+ <linearGradient id="zgBlueBlade" x1="0" x2="1"><stop stop-color="#1b68bb"/><stop offset=".38" stop-color="#9de9ff"/><stop offset=".52" stop-color="#fff"/><stop offset=".68" stop-color="#80dfff"/><stop offset="1" stop-color="#1b68bb"/></linearGradient>
+ <linearGradient id="zgRedBlade" x1="0" x2="1"><stop stop-color="#9f253d"/><stop offset=".38" stop-color="#ff9ca7"/><stop offset=".52" stop-color="#fff"/><stop offset=".68" stop-color="#ff8294"/><stop offset="1" stop-color="#9f253d"/></linearGradient>
+ <linearGradient id="zgSteel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4f7ff"/><stop offset=".24" stop-color="#788ca8"/><stop offset=".5" stop-color="#e7eef8"/><stop offset=".78" stop-color="#526780"/><stop offset="1" stop-color="#d8e4f2"/></linearGradient>
+ <linearGradient id="zgGrip" x1="0" x2="1"><stop stop-color="#111c2b"/><stop offset=".5" stop-color="#53657b"/><stop offset="1" stop-color="#172437"/></linearGradient>
+ <filter id="zgBlueGlow" x="-100%" y="-30%" width="300%" height="160%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="zgRedGlow" x="-100%" y="-30%" width="300%" height="160%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g transform="translate(130 95) rotate(-43)">
+ <path d="M0 -84 Q0 -92 4 -98 Q8 -92 8 -84 L8 35 Q4 42 0 35Z" fill="#c5f4ff" opacity=".35" filter="url(#zgBlueGlow)"/>
+ <path d="M3 -99 L7 -87 L7 35 Q4 41 1 35 L1 -87Z" fill="url(#zgBlueBlade)" stroke="#d9f8ff" stroke-width="1"/>
+ <path d="M4 -91 L4 30" stroke="#fff" stroke-width="1.4" opacity=".9"/>
+ <rect x="-3" y="34" width="14" height="9" rx="3" fill="url(#zgSteel)" stroke="#e5f2ff"/>
+ <path d="M-22 42 Q-18 38 -10 39 L18 39 Q25 40 26 45 L22 51 L-20 51Z" fill="url(#zgSteel)" stroke="#dce8f7" stroke-width="1.5"/>
+ <path d="M-18 44 H21 M-15 48 H18" stroke="#455a73" stroke-width="1.4"/>
+ <rect x="-7" y="50" width="15" height="42" rx="4" fill="url(#zgGrip)" stroke="#a9bdd2" stroke-width="1.3"/>
+ <path d="M-6 57 L7 63 M-6 67 L7 73 M-6 77 L7 83" stroke="#b8c8d9" stroke-width="2" opacity=".85"/>
+ <rect x="-8" y="88" width="17" height="7" rx="2" fill="url(#zgSteel)"/>
+ <path d="M-4 94 L0 103 L5 94Z" fill="#8ea4bd" stroke="#e6f1fc"/>
+</g>
+<g transform="translate(130 95) rotate(43)">
+ <path d="M0 -84 Q0 -92 4 -98 Q8 -92 8 -84 L8 35 Q4 42 0 35Z" fill="#ffc0c8" opacity=".35" filter="url(#zgRedGlow)"/>
+ <path d="M3 -99 L7 -87 L7 35 Q4 41 1 35 L1 -87Z" fill="url(#zgRedBlade)" stroke="#ffe1e5" stroke-width="1"/>
+ <path d="M4 -91 L4 30" stroke="#fff" stroke-width="1.4" opacity=".9"/>
+ <rect x="-3" y="34" width="14" height="9" rx="3" fill="url(#zgSteel)" stroke="#fff0f1"/>
+ <path d="M-22 42 Q-18 38 -10 39 L18 39 Q25 40 26 45 L22 51 L-20 51Z" fill="url(#zgSteel)" stroke="#f6dce2" stroke-width="1.5"/>
+ <path d="M-18 44 H21 M-15 48 H18" stroke="#674a5a" stroke-width="1.4"/>
+ <rect x="-7" y="50" width="15" height="42" rx="4" fill="url(#zgGrip)" stroke="#d8aeb7" stroke-width="1.3"/>
+ <path d="M-6 57 L7 63 M-6 67 L7 73 M-6 77 L7 83" stroke="#e7c6cd" stroke-width="2" opacity=".85"/>
+ <rect x="-8" y="88" width="17" height="7" rx="2" fill="url(#zgSteel)"/>
+ <path d="M-4 94 L0 103 L5 94Z" fill="#8ea4bd" stroke="#fff0f1"/>
+</g>
+<circle cx="130" cy="95" r="5" fill="#f3f7ff" stroke="#aebdd0" stroke-width="2"/>
+</svg></div>
  </button>
 <div class="hub sd-legacy-hub" aria-hidden="true">
   <div class="gc crash rz" onclick="Crash.open()"><div class="spc"></div><div class="stl" id="stl"></div><div class="shoot"></div><div class="crk" id="crk"></div><span class="mc" id="mc0">×2</span><span class="mc" id="mc1">×5</span><span class="mc" id="mc2">×3</span><span class="mc" id="mc3">×7</span><div class="gl"></div><div class="sk"></div><div class="frr"></div><span class="bc hit">ХИТ</span><div class="gt"><b>CRASH ›</b><small id="cov">Раунды нон-стоп</small></div></div>
@@ -1915,8 +1949,9 @@ sheet('<h2>ИГРЫ</h2><div class="lb">Выбери режим</div><div class=
 '<div class="xnm"><i style="animation-delay:0s">28</i><i style="animation-delay:1.2s">73</i><i style="animation-delay:2.4s">50</i></div>'+
 '<div class="xtr"><div class="g"></div></div><div class="xth"></div></div>'+
 '<div class="ct"><b>БОЛЬШЕ / МЕНЬШЕ ›</b><small>пресеты · до ×49</small></div></div>'+
+'<div class="cv zg-upgrade-cover" onclick="Up.open()"><div class="zg-cover-art">'+swordSvg+'</div><div class="ct"><b>UPGRADER ›</b><small>Выбери подарок для улучшения</small></div></div>'+
 
-'</div><div class="ms">Мини-игры с анимациями и быстрыми раундами.</div>',1)}};
+'</div><div class="ms">Выбери режим игры.</div>',1)}};
 function bf(i){return '<input class="fd" id="'+i+'" type="number" min="1" value="10" inputmode="numeric">'}
 function qb(i){return '<div class="q"><button onclick="setB(\''+i+'\',1)">1</button><button onclick="setB(\''+i+'\',5)">5</button><button onclick="setB(\''+i+'\',10)">10</button><button onclick="setB(\''+i+'\',25)">25</button><button onclick="setB(\''+i+'\',Math.max(1,Math.floor(D.bal)))">Всё</button></div>'}
 function setB(i,v){var e=$(i);if(e&&!e.disabled){e.value=Math.max(1,Math.round(v))}}
@@ -3530,6 +3565,87 @@ input,select,textarea,.fd{border-radius:11px!important;color:#eff6fc!important;b
 }
 @media(prefers-reduced-motion:reduce){
  *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
+}
+</style>
+
+
+<style id="zeragift-artwork-and-modal-unification">
+/* Original hand-crafted vector artwork: no generated raster art */
+#vMain .eg-sabers{right:1%!important;width:49%!important;height:100%!important;display:grid!important;place-items:center!important}
+#vMain .eg-sabers:before{content:none!important}
+#vMain .zg-crossed-swords{width:100%!important;height:94%!important;max-height:166px!important;overflow:visible!important;filter:drop-shadow(0 8px 12px rgba(0,0,0,.42))!important}
+#vMain .eg-pvp{background:linear-gradient(112deg,#111c2d,#17283d 68%,#1d2c42)!important}
+#vMain .eg-pvp:before{background:linear-gradient(100deg,rgba(7,15,27,.98),rgba(10,22,37,.86) 43%,rgba(20,38,58,.12))!important}
+#vMain .eg-pvp:after{border-color:rgba(160,197,228,.11)!important}
+#vMain .eg-arena{background:linear-gradient(112deg,#151e2d,#222b3b 70%,#29374a)!important}
+#vMain .eg-arena-art{display:grid!important;place-items:center!important;right:3%!important;width:44%!important;border:1px solid rgba(190,216,242,.16)!important;border-radius:16px!important;background:linear-gradient(145deg,#1a2b40,#111c2d)!important}
+#vMain .eg-arena-art:before{inset:14%!important;border:1px solid rgba(190,216,242,.22)!important;background:radial-gradient(circle,rgba(123,201,244,.10),transparent 68%)!important;box-shadow:none!important}
+#vMain .eg-arena-art:after{width:35%!important;height:35%!important;background:radial-gradient(circle,#c9e7fa 0 7%,#6598bd 8% 22%,#263e57 23% 100%)!important;border:1px solid rgba(204,230,249,.45)!important;box-shadow:0 0 22px rgba(105,173,220,.18)!important}
+#vMain .eg-arena-art i{display:none!important}
+#vMain .eg-mini{background:linear-gradient(112deg,#102436,#15364b 70%,#1d3d50)!important}
+#vMain .eg-mini:before{background:linear-gradient(100deg,rgba(7,15,27,.98),rgba(8,23,37,.86) 43%,rgba(16,51,68,.12))!important}
+#vMain .eg-mini-art:before{content:""!important;border:1px solid rgba(150,207,239,.22)!important;background:radial-gradient(circle,rgba(117,190,226,.12),transparent 70%)!important;box-shadow:none!important}
+#vMain .eg-mini-art svg{filter:drop-shadow(0 8px 10px rgba(0,0,0,.42))!important}
+.zg-upgrade-cover{position:relative!important;min-height:154px!important;overflow:hidden!important;border:1px solid rgba(188,211,237,.17)!important;border-radius:18px!important;background:linear-gradient(115deg,#111d30,#1a2d43 65%,#202b42)!important;cursor:pointer!important}
+.zg-upgrade-cover:before{content:""!important;position:absolute!important;inset:0!important;background:linear-gradient(90deg,rgba(7,15,27,.96),rgba(10,22,37,.70) 47%,rgba(15,31,49,.1))!important;pointer-events:none!important}
+.zg-cover-art{position:absolute!important;right:0!important;top:0!important;width:60%!important;height:100%!important;display:grid!important;place-items:center!important}
+.zg-cover-art:before{content:""!important;position:absolute!important;width:126px!important;height:126px!important;border:1px solid rgba(177,207,231,.17)!important;border-radius:50%!important;box-shadow:0 0 0 12px rgba(177,207,231,.025)!important}
+.zg-cover-art .zg-crossed-swords{position:relative!important;width:100%!important;height:94%!important;max-height:150px!important;overflow:visible!important;filter:drop-shadow(0 8px 12px rgba(0,0,0,.45))!important}
+.zg-upgrade-cover .ct{position:absolute!important;z-index:3!important;left:15px!important;bottom:15px!important;max-width:54%!important}
+.zg-upgrade-cover .ct b{font-size:15px!important;letter-spacing:1.1px!important;color:#edf6ff!important}
+.zg-upgrade-cover .ct small{font-size:10px!important;color:#a9bed3!important}
+.zg-upgrade-cover:active{transform:scale(.99)!important}
+/* A single blue/steel visual language for every overlay, sheet and dialog */
+:root{
+ --zg-modal-bg:linear-gradient(145deg,#1a2b40 0%,#142238 48%,#0d192a 100%);
+ --zg-modal-border:rgba(172,207,235,.22);
+ --zg-modal-text:#edf5fc;
+ --zg-modal-muted:#9fb4ca;
+ --zg-modal-accent:#9bd5f6;
+ --zg-modal-button:linear-gradient(135deg,#d9efff,#8bc9ef 60%,#68addd);
+}
+.veil,.pv{background:rgba(3,9,18,.78)!important;backdrop-filter:blur(13px) saturate(125%)!important;-webkit-backdrop-filter:blur(13px) saturate(125%)!important}
+.sh,.pp{
+ color:var(--zg-modal-text)!important;
+ background:var(--zg-modal-bg)!important;
+ border:1px solid var(--zg-modal-border)!important;
+ border-radius:22px!important;
+ box-shadow:0 24px 72px rgba(0,0,0,.52),inset 0 1px rgba(255,255,255,.09)!important;
+}
+.sh:before,.pp:before{background:radial-gradient(ellipse at 18% 0%,rgba(130,190,230,.10),transparent 55%)!important}
+.sh h2,.pp h2{color:#edf5fc!important}
+.sh .lb,.pp .lb,.sh .ms,.pp .ms,.sh small,.pp small{color:var(--zg-modal-muted)!important}
+.sh .x,.pp .x{background:rgba(205,229,247,.09)!important;border:1px solid rgba(172,207,235,.15)!important;color:#e6f2fc!important}
+.sh .act,.pp .act,.sh .tu,.pp .tu{
+ background:var(--zg-modal-button)!important;color:#10283d!important;
+ border:1px solid rgba(220,241,255,.42)!important;box-shadow:0 5px 16px rgba(75,151,201,.14)!important;
+}
+.sh .act.gh,.pp .act.gh,.sh .back,.pp .back{
+ color:#dce9f6!important;background:rgba(213,232,247,.07)!important;
+ border:1px solid rgba(172,207,235,.17)!important;box-shadow:none!important;
+}
+.sh .act.gd,.pp .act.gd{background:linear-gradient(135deg,#f3dfbb,#dcb879)!important;color:#32240f!important;border-color:rgba(247,226,190,.4)!important}
+.sh .act.co,.pp .act.co{background:linear-gradient(135deg,#f2c8cc,#d98994)!important;color:#3a1a23!important}
+.sh .act.vi,.pp .act.vi{background:linear-gradient(135deg,#d9d3f7,#a8a0df)!important;color:#24203e!important}
+.sh input,.sh select,.sh textarea,.pp input,.pp select,.pp textarea,.sh .fd,.pp .fd{
+ color:#edf5fc!important;background:rgba(5,14,25,.72)!important;border:1px solid rgba(172,207,235,.2)!important;
+}
+.sh .ub,.sh .us,.sh .sub,.sh .stp,.sh .fhero,.sh .ftab>div,.sh .copyrow,.sh .cbHead,.sh .tk,.sh .live,
+.pp .ub,.pp .us,.pp .sub,.pp .stp,.pp .fhero,.pp .ftab>div,.pp .copyrow,.pp .cbHead,.pp .tk,.pp .live,
+.hlist .cv{
+ background:linear-gradient(145deg,rgba(194,221,243,.085),rgba(194,221,243,.025)),rgba(10,22,37,.72)!important;
+ border:1px solid rgba(172,207,235,.15)!important;
+ box-shadow:inset 0 1px rgba(255,255,255,.06)!important;
+}
+.sh .tb button,.pp .tb button{background:rgba(194,221,243,.07)!important;color:#b9cde0!important;border-color:rgba(172,207,235,.15)!important}
+.sh .tb button.on,.pp .tb button.on{background:rgba(117,184,225,.18)!important;color:#e7f5ff!important;border-color:rgba(153,208,241,.35)!important}
+@media(max-width:430px){
+ #vMain .eg-sabers{width:46%!important;right:1%!important}
+ #vMain .eg-sabers .zg-crossed-swords{width:108%!important;height:90%!important}
+ .zg-upgrade-cover{min-height:140px!important}
+ .zg-cover-art{width:58%!important}
+ .zg-cover-art:before{width:102px!important;height:102px!important}
+ .zg-upgrade-cover .ct{left:12px!important;bottom:12px!important}
 }
 </style>
 
