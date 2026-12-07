@@ -1479,6 +1479,65 @@ main{max-width:760px!important;padding:12px 12px 105px!important}
 .cos .ship,.cos .ship .rin,.cos .ship svg{display:block!important;visibility:visible!important;opacity:1!important}.cos .ship{z-index:9!important;pointer-events:none!important}
 @media(max-width:390px){.sd-homebar{padding:10px!important;min-height:80px!important}.sd-brand-mark{width:41px!important;height:41px!important}.sd-brand b{font-size:17px!important}.sd-balance{gap:5px!important;padding:6px!important}.sd-balance button{width:35px!important;height:35px!important}#vCases .cases{gap:9px!important}}
 </style>
+
+<style id="eg-screenshot-home-v1">
+:root{--eg-bg:#100b08;--eg-panel:#201a17;--eg-border:rgba(255,255,255,.105);--eg-gold:#f39a55;--eg-text:#f7f2ef}
+html,body{background:var(--eg-bg)!important;color:var(--eg-text)!important}
+body{font-family:Arial,Helvetica,sans-serif!important}
+header{display:none!important}
+main{width:100%!important;max-width:760px!important;margin:0 auto!important;padding:12px 18px 112px!important}
+.view.on#vMain{display:flex!important;flex-direction:column!important;gap:20px!important;grid-template-columns:none!important;grid-template-areas:none!important}
+.eg-topbar{min-height:112px;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:15px 17px;margin-bottom:4px;border:1px solid var(--eg-border);border-radius:24px;background:linear-gradient(120deg,#2a211e,#1c1715 65%,#28201b);box-shadow:0 8px 22px #0005,inset 0 1px #ffffff0c}
+.eg-brand{display:flex;flex-direction:column;gap:1px;line-height:1}
+.eg-brand span{font-size:12px;font-weight:900;letter-spacing:3px;color:#c8b8ae}
+.eg-brand b{font-size:23px;font-weight:1000;letter-spacing:-1px;color:#ffb16f;text-shadow:0 2px 14px #f18b4a44}
+.eg-controls{display:flex;align-items:center;gap:7px;padding:5px;border:1px solid #ffffff14;border-radius:40px;background:#15110f}
+.eg-controls button{flex:0 0 auto}
+.eg-round,.eg-plus{width:45px;height:45px;border-radius:50%;border:1px solid #a66a38;background:linear-gradient(145deg,#30221b,#171311);color:#ffad68;font-size:22px;font-weight:900;box-shadow:inset 0 1px #ffffff12}
+.eg-round.muted{opacity:.5}
+.eg-plus{background:linear-gradient(145deg,#ffbf82,#f07835);color:#3a1d0d;font-size:29px;border:0;box-shadow:0 4px 14px #f18b4a55}
+.eg-stars{white-space:nowrap;color:#ffad68;font-size:20px;font-weight:900;padding:0 4px}
+.eg-stars span{font-size:23px}
+.eg-gear{font-size:24px}
+.eg-card{position:relative;overflow:hidden;width:100%;height:207px;min-height:207px;display:flex;align-items:center;justify-content:space-between;text-align:left;padding:23px 23px;border:1px solid var(--eg-border);border-radius:28px;background:linear-gradient(120deg,#211a17,#1b1715 68%,#251c18);color:var(--eg-text);box-shadow:0 7px 22px #0004,inset 0 1px #ffffff0a;cursor:pointer}
+.eg-copy{position:relative;z-index:2;display:flex;flex-direction:column;align-items:flex-start;max-width:53%;min-width:0}
+.eg-pills{display:flex;align-items:center;gap:9px;margin-bottom:16px;white-space:nowrap}
+.eg-new{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 16px;border-radius:30px;background:linear-gradient(145deg,#ffc18a,#f47c38);color:#3b1e0e;font-size:13px;font-weight:1000;box-shadow:inset 0 1px #fff9}
+.eg-online{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 12px;border:1px solid #27663d;border-radius:25px;background:#153321;color:#54c981;font-size:13px;font-weight:800}
+.eg-online b{font-size:16px}
+.eg-darkpill{display:inline-flex;align-items:center;min-height:34px;padding:0 12px;border-radius:22px;background:#302a26;color:#eee6e0;font-size:12px;font-weight:1000}
+.eg-copy strong{font-size:clamp(29px,6vw,44px);font-weight:1000;letter-spacing:-1.5px;line-height:1.05;margin-bottom:12px}
+.eg-copy small{font-size:14px;font-weight:700;line-height:1.25;color:#aaa19b}
+.eg-cases{height:207px}
+.eg-gifts{position:absolute;right:10px;top:30px;bottom:28px;width:55%;display:flex;align-items:center;gap:6px;overflow:hidden}
+.eg-gifts div{height:130px;min-width:30%;border:1px solid #9d744f66;border-radius:19px;background:linear-gradient(145deg,#30231f,#171419);display:grid;place-items:center;box-shadow:inset 0 1px #fff1,0 0 14px #e5a45a12}
+.eg-gifts div:nth-child(2){background:linear-gradient(145deg,#342a36,#1c1822);border-color:#8e6a9a88}
+.eg-gifts img{width:85%;height:85%;object-fit:contain;filter:drop-shadow(0 5px 7px #0009)}
+.eg-arena{height:207px}
+.eg-arena-art{position:absolute;right:0;top:0;bottom:0;width:52%;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;overflow:hidden;background:linear-gradient(135deg,#d84a53 0 25%,#7d4fc0 25% 52%,#497c45 52% 75%,#594c86 75%);clip-path:polygon(0 0,100% 0,100% 100%,23% 100%,0 58%)}
+.eg-arena-art:after{content:"";position:absolute;left:0;top:50%;width:100%;height:3px;background:#f4b86e;transform:rotate(-35deg);box-shadow:0 0 12px #fff8}
+.eg-arena-art i{display:grid;place-items:center;font-size:36px;font-style:normal;text-shadow:0 5px 8px #0008}
+.eg-mini{height:213px}
+.eg-mini-art{position:absolute;right:5px;top:4px;width:46%;height:100%;display:grid;place-items:center}
+.eg-mini-art svg{width:100%;height:90%;filter:drop-shadow(0 9px 9px #0009);transform:rotate(-7deg)}
+.eg-mult{position:absolute;z-index:2;padding:6px 9px;border-radius:6px;background:#13a85c;color:white;font-size:12px;font-weight:1000;transform:rotate(12deg);box-shadow:0 3px 8px #0005}
+.eg-mult.m1{top:9px;left:4%}.eg-mult.m2{right:9%;top:57%}.eg-mult.m3{left:8%;bottom:22px}
+.eg-dots{position:absolute;bottom:8px;left:43%;display:flex;gap:17px}
+.eg-dots i{width:8px;height:8px;border-radius:50%;background:#6e6660}.eg-dots i:first-child{background:#f29b5d;box-shadow:0 0 8px #f29b5d}
+.eg-pvp{height:207px}
+.eg-sabers{position:absolute;right:7%;width:47%;display:flex;align-items:center;justify-content:space-between}
+.eg-sabers span{font-size:60px;transform:rotate(-38deg);filter:drop-shadow(0 0 8px currentColor)}
+.eg-sabers .blue{color:#34d8ff}.eg-sabers .red{color:#ff6a28;transform:rotate(38deg)}
+.eg-sabers b{font-size:37px;font-style:italic;color:#f39b5b}
+.eg-hidden-inventory{display:none}
+.dock.eg-dock{position:fixed!important;z-index:80!important;left:50%!important;bottom:16px!important;transform:translateX(-50%)!important;width:calc(100% - 36px)!important;max-width:680px!important;height:100px!important;padding:9px 7px!important;display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:3px!important;border:1px solid #ffffff14!important;border-radius:26px!important;background:linear-gradient(145deg,#251d19,#1b1715)!important;box-shadow:0 12px 35px #0009,inset 0 1px #ffffff12!important}
+.dock.eg-dock button{min-width:0!important;width:100%!important;height:80px!important;border:1px solid transparent!important;border-radius:21px!important;background:transparent!important;color:#958a82!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:4px!important;font-size:12px!important;font-weight:700!important;white-space:nowrap!important}
+.dock.eg-dock button i{font-style:normal!important;font-size:25px!important;line-height:1.1!important}
+.dock.eg-dock button.on{background:linear-gradient(145deg,#4a2c1c,#342016)!important;border-color:#a96a3d!important;color:#ffad6c!important;box-shadow:inset 0 1px #fff2,0 0 18px #f08b3c18!important}
+@media(max-width:390px){main{padding-left:12px!important;padding-right:12px!important}.eg-card{padding:17px!important;height:190px!important;min-height:190px!important}.eg-copy{max-width:57%}.eg-pills{gap:5px}.eg-new{padding:0 10px;font-size:11px}.eg-online{padding:0 8px;font-size:11px}.eg-copy strong{font-size:30px}.eg-copy small{font-size:12px}.eg-controls{gap:4px}.eg-round,.eg-plus{width:36px;height:36px}.eg-stars{font-size:16px}.eg-brand b{font-size:19px}.dock.eg-dock{width:calc(100% - 24px)!important}.dock.eg-dock button{font-size:10px!important}}
+@media(min-width:600px){.eg-card{height:220px}.eg-gifts div{height:150px}}
+</style>
+
 </head>
 <body>
 <div id="loader"><div class="lglow"></div><div class="lring"></div>
@@ -1493,35 +1552,37 @@ main{max-width:760px!important;padding:12px 12px 105px!important}
 </header>
 <main>
 <div class="view on" id="vMain">
-
- <div class="sd-homebar">
-  <div class="sd-brand"><span class="sd-brand-mark">S</span><div><b>SKELET<span>DROP</span></b><small>TELEGRAM GIFTS</small></div></div>
-  <div class="sd-balance"><small>БАЛАНС</small><b>⭐ <span id="sdTopBalance">0</span></b><button onclick="Dep.open()" aria-label="Пополнить">＋</button></div>
+ <div class="eg-topbar">
+  <div class="eg-brand"><span>EASY</span><b>SPIN GIFT</b></div>
+  <div class="eg-controls">
+   <button class="eg-round" aria-label="Звук" onclick="this.classList.toggle('muted');toast(this.classList.contains('muted')?'Звук выключен':'Звук включён')">◖))</button>
+   <div class="eg-stars"><b id="sdTopBalance">0</b> <span>★</span></div>
+   <button class="eg-plus" aria-label="Пополнить" onclick="Dep.open()">＋</button>
+   <button class="eg-round" aria-label="Уменьшить" onclick="toast('Минимальная ставка')">−</button>
+   <button class="eg-round eg-gear" aria-label="Настройки" onclick="sheet('<h2>НАСТРОЙКИ</h2><div class=&quot;lb&quot;>Настройки игры и интерфейса</div><button class=&quot;act gh&quot; onclick=&quot;closeM()&quot;>Закрыть</button>')">⚙</button>
+  </div>
  </div>
- <div class="sd-homecards">
-  <button class="sd-homecard sd-cases-card" onclick="go('cases')">
-   <span class="sd-chip gold">✦ КОЛЛЕКЦИЯ</span><strong>КЕЙСЫ</strong><small>NFT-подарки Telegram внутри</small>
-   <span class="sd-card-art gifts"><img src="https://denzyve.github.io/cdn-telegram-gifts/assets/webp/gift_5170314324215857265.webp" alt=""><img src="https://denzyve.github.io/cdn-telegram-gifts/assets/webp/gift_5168043875654172773.webp" alt=""><img src="https://denzyve.github.io/cdn-telegram-gifts/assets/webp/gift_5170521118301225164.webp" alt=""></span>
-  </button>
-  <button class="sd-homecard sd-arena-card" onclick="Crash.open()">
-   <span class="sd-chip">✦ LIVE РАУНДЫ</span><strong>CRASH ARENA</strong><small>Следи за раундом и коэффициентом</small>
-   <span class="sd-card-art arena"><i></i><i></i><i></i><b>×</b></span>
-  </button>
-  <button class="sd-homecard sd-mini-card" onclick="Hub.open()">
-   <span class="sd-chip gold">✦ 3 РЕЖИМА</span><strong>МИНИ-ИГРЫ</strong><small>Plinko · Mines · Hi-Lo</small>
-   <span class="sd-card-art mini"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-  </button>
-  <button class="sd-homecard sd-upgrader-card" onclick="Up.open()">
-   <span class="sd-chip">✦ АПГРЕЙД</span><strong>UPGRADER</strong><small>Попробуй улучшить предмет</small>
-   <span class="sd-card-art duel"><b>↗</b><i></i></span>
-  </button>
+ <div class="eg-card eg-cases" onclick="go('cases')">
+  <div class="eg-copy"><div class="eg-pills"><span class="eg-new">✦ NEW</span><span class="eg-online">♟ <b>26</b> играют</span></div><strong>КЕЙСЫ</strong><small>NFT-подарки Telegram внутри</small></div>
+  <div class="eg-gifts">
+   <div><img src="https://denzyve.github.io/cdn-telegram-gifts/assets/webp/gift_5170314324215857265.webp" alt="NFT подарок"></div>
+   <div><img src="https://denzyve.github.io/cdn-telegram-gifts/assets/webp/gift_5168043875654172773.webp" alt="NFT подарок"></div>
+   <div><img src="https://denzyve.github.io/cdn-telegram-gifts/assets/webp/gift_5170521118301225164.webp" alt="NFT подарок"></div>
+  </div>
  </div>
- <div class="hub sd-legacy-hub" aria-hidden="true">
-  <div class="gc crash rz" onclick="Crash.open()"><div class="spc"></div><div class="stl" id="stl"></div><div class="shoot"></div><div class="crk" id="crk"></div><span class="mc" id="mc0">×2</span><span class="mc" id="mc1">×5</span><span class="mc" id="mc2">×3</span><span class="mc" id="mc3">×7</span><div class="gl"></div><div class="sk"></div><div class="frr"></div><span class="bc hit">ХИТ</span><div class="gt"><b>CRASH ›</b><small id="cov">Раунды нон-стоп</small></div></div>
-  <div class="gc upg rz" onclick="Up.open()"><div class="bgr"></div><div class="ud"><div class="halo"></div><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="80" fill="none" stroke="#6b4a00" stroke-width="18"/><circle cx="100" cy="100" r="80" fill="none" stroke="#0d9488" stroke-width="18" stroke-dasharray="170 502" transform="rotate(-90 100 100)"/><circle cx="100" cy="100" r="80" fill="none" stroke="#dc2626" stroke-width="18" stroke-dasharray="332 502" stroke-dashoffset="-170" transform="rotate(-90 100 100)" opacity=".55"/><g class="nd"><path d="M100 6 L111 32 L89 32z" fill="#fff"/><rect x="98.2" y="30" width="3.6" height="54" fill="#fff" opacity=".8"/><circle cx="100" cy="100" r="9" fill="#fff"/><circle cx="100" cy="100" r="4" fill="#6b4a00"/></g></svg></div><div class="gl"></div><div class="sk"></div><div class="frr"></div><span class="bc new">NEW</span><div class="gt"><b>UPGRADER ›</b><small>Ставка → приз дороже</small></div></div>
-  <button class="ph rz" onclick="Hub.open()"><div class="bgr"></div><div class="gl"></div><div class="frr"></div><div class="ptx"><b>PLAY HUB ›</b><small>3 игры внутри</small><div class="tags"><span>PLINKO</span><span>MINES</span><span>HI-LO</span></div></div><div class="stk"><div class="mi p" id="miniPk"><u>PLINKO</u></div><div class="mi m"><u>MINES</u><div class="mg"><span class="mt"><i>💎</i></span><span class="mt"><i>💎</i></span><span class="mt"><i>💣</i></span></div></div></div></button>
- </div>
-<h2 class="rz" id="iH">Инвентарь <em id="iC">0</em></h2><div class="shelf" id="iG"></div>
+ <button class="eg-card eg-arena" onclick="Crash.open()">
+  <div class="eg-copy"><div class="eg-pills"><span class="eg-darkpill">● ДЖЕКПОТ</span><span class="eg-online">♟ <b>26</b> играют</span></div><strong>АРЕНА</strong><small>Победитель забирает весь банк</small></div>
+  <div class="eg-arena-art"><i>🐈‍⬛</i><i>🧸</i><i>🎁</i><i>🍑</i></div>
+ </button>
+ <button class="eg-card eg-mini" onclick="Hub.open()">
+  <div class="eg-copy"><div class="eg-pills"><span class="eg-new">✦ 5 РЕЖИМОВ</span><span class="eg-online">♟ <b>67</b> играют</span></div><strong>МИНИ ИГРЫ</strong><small>Краш · Апгрейд · Плинко · Мины · Слоты</small></div>
+  <div class="eg-mini-art"><span class="eg-mult m1">×1.67</span><svg viewBox="0 0 230 160" role="img" aria-label="Ракета"><g transform="translate(112 78) rotate(35)"><path d="M0 -65 C24 -45 32 -8 24 30 L0 50 -24 30 C-32 -8 -24 -45 0 -65Z" fill="#d9e7ed" stroke="#9aabb9" stroke-width="4"/><path d="M0 -58 C15 -38 19 -7 15 17 L0 32 -15 17 C-19 -7 -15 -38 0 -58Z" fill="#527da6"/><circle cy="-23" r="14" fill="#153b65" stroke="#e9f5ff" stroke-width="5"/><path d="M-22 14 -49 42 -24 38 M22 14 49 42 24 38" fill="#e95c48" stroke="#a52f2a" stroke-width="4"/><path d="M-9 49 0 82 9 49Z" fill="#ffbd45"/><path d="M-5 51 0 77 5 51Z" fill="#ff6b2f"/></g></svg><span class="eg-mult m2">×1.57</span><span class="eg-mult m3">×2.71</span><div class="eg-dots"><i></i><i></i><i></i><i></i><i></i></div></div>
+ </button>
+ <button class="eg-card eg-pvp" onclick="toast('PVP-режим скоро появится')">
+  <div class="eg-copy"><div class="eg-pills"><span class="eg-darkpill">★ НА ЗВЁЗДЫ</span><span class="eg-online">♟ <b>14</b> играют</span></div><strong>PVP ИГРЫ</strong><small>Дуэль 1 на 1 на звёзды</small></div>
+  <div class="eg-sabers"><span class="blue">⚔</span><b>VS</b><span class="red">⚔</span></div>
+ </button>
+ <div class="eg-hidden-inventory" id="iH">Инвентарь <em id="iC">0</em><div class="shelf" id="iG"></div></div>
 </div>
 <div class="view" id="vCases">
  <button class="back" onclick="go('main')">‹ На главную</button>
@@ -1556,11 +1617,13 @@ main{max-width:760px!important;padding:12px 12px 105px!important}
  <div class="ms" id="refM" style="margin-top:8px">Скопируй ссылку и отправь друзьям</div>
 </div>
 </main>
-<div class="dock">
-<button class="on" data-v="main"><i>⌂</i>Главная</button>
-<button data-v="cases"><i>◇</i>Кейсы</button>
-<button data-v="main" data-go="iH"><i>▤</i>Инвентарь</button>
-<button data-v="farm"><i>⛏️</i>Фарм</button></div>
+<div class="dock eg-dock">
+<button class="on" data-v="main" onclick="go('main')"><i>⌂</i>Главная</button>
+<button data-v="farm" onclick="go('farm')"><i>▣</i>Задания</button>
+<button data-v="cases" onclick="go('cases')"><i>▤</i>Розыгрыши</button>
+<button data-v="main" data-go="iH" onclick="go('main','iH')"><i>♜</i>Лидеры</button>
+<button data-v="main" data-go="account" onclick="sheet('<h2>АККАУНТ</h2><div class=&quot;lb&quot;>Ваш игровой профиль и баланс</div><div class=&quot;lb&quot;>⭐ <span id=&quot;balv&quot;>0</span></div><button class=&quot;act gh&quot; onclick=&quot;closeM()&quot;>Закрыть</button>')"><i>♙</i>Аккаунт</button>
+</div>
 <div class="veil" id="veil"><div class="sh" id="sh"></div></div>
 <div class="pv" id="pv"><div class="pp" id="pp"></div></div>
 <script>
