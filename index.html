@@ -3741,9 +3741,11 @@ input,select,textarea,.fd{border-radius:11px!important;color:#eff6fc!important;b
 .eg-gifts:hover .eg-reel-track{animation-play-state:paused}
 .eg-mini-art{right:1%;width:50%;height:100%;top:0;display:block;overflow:hidden}
 .eg-mini-preview{position:absolute;inset:8px 5px 9px 0;border:1px solid rgba(255,255,255,.15);border-radius:18px;background:linear-gradient(145deg,rgba(255,255,255,.13),rgba(255,255,255,.025));box-shadow:inset 0 1px rgba(255,255,255,.18),0 10px 25px #0005;backdrop-filter:blur(10px);overflow:hidden}
-.eg-mini-scene{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0;transform:translateX(18px) scale(.97);animation:zg-scene-cycle 12s infinite cubic-bezier(.22,.7,.25,1)}
-.scene-plinko{animation-delay:0s}.scene-mines{animation-delay:4s}.scene-hilo{animation-delay:8s}
-@keyframes zg-scene-cycle{0%,3%{opacity:0;transform:translateX(18px) scale(.97)}7%,27%{opacity:1;transform:translateX(0) scale(1)}32%,100%{opacity:0;transform:translateX(-18px) scale(.97)}}
+.eg-mini-scene{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0;transform:translateX(18px) scale(.97);animation-duration:12s;animation-iteration-count:infinite;animation-timing-function:cubic-bezier(.22,.7,.25,1)}
+.scene-plinko{animation-name:zg-scene-plinko}.scene-mines{animation-name:zg-scene-mines}.scene-hilo{animation-name:zg-scene-hilo}
+@keyframes zg-scene-plinko{0%{opacity:1;transform:translateX(0) scale(1)}27%{opacity:1}32%{opacity:0;transform:translateX(-18px) scale(.97)}95%{opacity:0;transform:translateX(18px) scale(.97)}100%{opacity:1;transform:translateX(0) scale(1)}}
+@keyframes zg-scene-mines{0%,27%{opacity:0;transform:translateX(18px) scale(.97)}32%,59%{opacity:1;transform:translateX(0) scale(1)}64%,100%{opacity:0;transform:translateX(-18px) scale(.97)}}
+@keyframes zg-scene-hilo{0%,59%{opacity:0;transform:translateX(18px) scale(.97)}64%,91%{opacity:1;transform:translateX(0) scale(1)}96%,100%{opacity:0;transform:translateX(-18px) scale(.97)}}
 .scene-name{position:absolute;top:8px;right:9px;color:rgba(255,255,255,.72);font-size:8px;font-weight:950;letter-spacing:1.2px}
 .plinko-preview{position:relative;width:88%;height:76%;padding-top:7px}
 .plinko-pins{position:absolute;inset:8px 12% 20px;background-image:radial-gradient(circle,rgba(231,241,255,.95) 1.7px,transparent 2.3px);background-size:17px 13px;background-position:center}
