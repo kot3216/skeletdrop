@@ -1595,6 +1595,19 @@ main{max-width:760px!important;margin:0 auto!important;padding:12px 18px 125px!i
 #vMain .eg-cases .eg-gifts img{filter:drop-shadow(0 7px 9px rgba(0,0,0,.62))!important}
 @media(max-width:430px){#vMain .eg-upgrader-main .eg-sabers{width:48%;right:1%}#vMain .eg-upgrader-main .zg-crossed-swords{max-height:145px}}
 </style>
+
+<style id="zg-crash-visual-hotfix-v2">
+/* Keep the Crash arena readable through the full explosion cycle. */
+#sh .cos{isolation:isolate;background:radial-gradient(ellipse at 52% 72%,rgba(27,77,111,.42),transparent 48%),linear-gradient(180deg,#101c31 0%,#091526 58%,#060d19 100%)!important}
+#sh .cos .ship{z-index:5;transition:opacity .16s ease;pointer-events:none}
+#sh .cos .bom{z-index:6;mix-blend-mode:screen;background:radial-gradient(circle,#fff 0%,#ffe5a3 18%,#ff9b43 38%,rgba(239,75,55,.65) 58%,transparent 76%);box-shadow:0 0 18px rgba(255,151,68,.65)}
+#sh .cos .bom.go{animation:zgCrashBurst .62s cubic-bezier(.16,.7,.3,1) forwards}
+@keyframes zgCrashBurst{0%{transform:scale(.25);opacity:0}16%{opacity:1}58%{transform:scale(5.2);opacity:.88}100%{transform:scale(7.2);opacity:0}}
+#sh .cos .bigm{z-index:8;text-shadow:0 2px 14px rgba(0,0,0,.75),0 0 22px rgba(255,106,85,.35)}
+#sh .cos .slayer,#sh .cos .nebA,#sh .cos .nebB,#sh .cos .horizon{pointer-events:none}
+#sh .cos .nebA{background:radial-gradient(circle,rgba(61,139,202,.2),transparent 70%)}
+#sh .cos .slayer.s3 i{box-shadow:0 0 7px rgba(170,210,255,.8),0 0 13px rgba(93,151,210,.35)}
+</style>
 </head>
 <body>
 <div id="loader"><div class="lglow"></div><div class="lring"></div>
@@ -1632,7 +1645,7 @@ main{max-width:760px!important;margin:0 auto!important;padding:12px 18px 125px!i
   <div class="eg-arena-art eg-crash-rocket"><div class="rocket-slot"></div></div>
  </button>
  <button class="eg-card eg-mini" onclick="Hub.open()">
-  <div class="eg-copy"><div class="eg-pills"><span class="eg-new">✦ 5 РЕЖИМОВ</span><span class="eg-online">♟ <b>67</b> играют</span></div><strong>МИНИ ИГРЫ</strong><small>Краш · Апгрейд · Плинко · Мины · Слоты</small></div>
+  <div class="eg-copy"><div class="eg-pills"><span class="eg-new">✦ 3 РЕЖИМА</span><span class="eg-online">♟ <b>67</b> играют</span></div><strong>МИНИ ИГРЫ</strong><small>Плинко · Мины · Больше / меньше</small></div>
   <div class="eg-mini-art"><span class="eg-mult m1">×1.67</span><svg viewBox="0 0 230 160" role="img" aria-label="Ракета"><g transform="translate(112 78) rotate(35)"><path d="M0 -65 C24 -45 32 -8 24 30 L0 50 -24 30 C-32 -8 -24 -45 0 -65Z" fill="#d9e7ed" stroke="#9aabb9" stroke-width="4"/><path d="M0 -58 C15 -38 19 -7 15 17 L0 32 -15 17 C-19 -7 -15 -38 0 -58Z" fill="#527da6"/><circle cy="-23" r="14" fill="#153b65" stroke="#e9f5ff" stroke-width="5"/><path d="M-22 14 -49 42 -24 38 M22 14 49 42 24 38" fill="#e95c48" stroke="#a52f2a" stroke-width="4"/><path d="M-9 49 0 82 9 49Z" fill="#ffbd45"/><path d="M-5 51 0 77 5 51Z" fill="#ff6b2f"/></g></svg><span class="eg-mult m2">×1.57</span><span class="eg-mult m3">×2.71</span><div class="eg-dots"><i></i><i></i><i></i><i></i><i></i></div></div>
  </button>
  <button class="eg-card eg-pvp eg-upgrader-main" onclick="Up.open()">
@@ -1770,8 +1783,8 @@ function openChannel(){try{if(TGW&&TGW.openTelegramLink){TGW.openTelegramLink(CH
 function rocket(){
 return '<div class="rin" style="transform:rotate(38deg)"><svg viewBox="0 0 80 168" xmlns="http://www.w3.org/2000/svg">'+
 '<defs><linearGradient id="rbod" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5470"/><stop offset=".12" stop-color="#b9c6da"/><stop offset=".32" stop-color="#f4f8ff"/><stop offset=".48" stop-color="#fff"/><stop offset=".62" stop-color="#e2eaf6"/><stop offset=".84" stop-color="#79849f"/><stop offset="1" stop-color="#3c4560"/></linearGradient>'+
-'<linearGradient id="rnose" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#062a26"/><stop offset=".18" stop-color="#0d9488"/><stop offset=".42" stop-color="#2dd4bf"/><stop offset=".54" stop-color="#a8fff2"/><stop offset=".78" stop-color="#14b8a6"/><stop offset="1" stop-color="#05201d"/></linearGradient>'+
-'<linearGradient id="rfin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a8fff2"/><stop offset=".35" stop-color="#2dd4bf"/><stop offset=".7" stop-color="#0d9488"/><stop offset="1" stop-color="#05201d"/></linearGradient>'+
+'<linearGradient id="rnose" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#53647c"/><stop offset=".18" stop-color="#aebed0"/><stop offset=".42" stop-color="#eef5ff"/><stop offset=".54" stop-color="#ffffff"/><stop offset=".78" stop-color="#a8b8cd"/><stop offset="1" stop-color="#46556d"/></linearGradient>'+
+'<linearGradient id="rfin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffcf8a"/><stop offset=".35" stop-color="#f28b45"/><stop offset=".7" stop-color="#a94732"/><stop offset="1" stop-color="#422638"/></linearGradient>'+
 '<linearGradient id="rnoz" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#101524"/><stop offset=".3" stop-color="#4a5470"/><stop offset=".55" stop-color="#8892b0"/><stop offset=".8" stop-color="#3a4258"/><stop offset="1" stop-color="#0c101c"/></linearGradient>'+
 '<radialGradient id="rglass" cx=".34" cy=".28" r=".72"><stop offset="0" stop-color="#f0fffc"/><stop offset=".3" stop-color="#7ff0e2"/><stop offset=".62" stop-color="#14b8a6"/><stop offset="1" stop-color="#031a17"/></radialGradient>'+
 '<radialGradient id="rfo" cx=".5" cy=".04" r=".96"><stop offset="0" stop-color="#fffef8"/><stop offset=".14" stop-color="#fde68a"/><stop offset=".32" stop-color="#fbbf24"/><stop offset=".55" stop-color="#ff8a3c" stop-opacity=".8"/><stop offset=".78" stop-color="#ff6b6b" stop-opacity=".35"/><stop offset="1" stop-color="#ee5253" stop-opacity="0"/></radialGradient>'+
@@ -2009,7 +2022,7 @@ sheet('<h2>ИГРЫ</h2><div class="lb">Выбери режим</div><div class=
 '<div class="xnm"><i style="animation-delay:0s">28</i><i style="animation-delay:1.2s">73</i><i style="animation-delay:2.4s">50</i></div>'+
 '<div class="xtr"><div class="g"></div></div><div class="xth"></div></div>'+
 '<div class="ct"><b>БОЛЬШЕ / МЕНЬШЕ ›</b><small>пресеты · до ×49</small></div></div>'+
-'<div class="cv zg-upgrade-cover" onclick="Up.open()"><div class="zg-cover-art">'+swordSvg+'</div><div class="ct"><b>UPGRADER ›</b><small>Выбери подарок для улучшения</small></div></div>'+
+
 
 '</div><div class="ms">Выбери режим игры.</div>',1)}};
 function bf(i){return '<input class="fd" id="'+i+'" type="number" min="1" value="10" inputmode="numeric">'}
