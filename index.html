@@ -3779,5 +3779,41 @@ input,select,textarea,.fd{border-radius:11px!important;color:#eff6fc!important;b
 @media(max-width:390px){.eg-reel-item{width:51px;flex-basis:51px;height:102px}.eg-reel-focus{width:57px;height:116px}.eg-mini-preview{inset:10px 3px 11px 0}.hilo-preview b{width:34px;height:49px}.eg-sabers{width:48%;right:2%}}
 @media(prefers-reduced-motion:reduce){.eg-reel-track,.eg-mini-scene,.eg-mini-dots i,.saber-motion-blue,.saber-motion-red,.saber-impact,.plinko-ball,.mines-preview i,.hilo-preview b.hilo-next{animation:none!important}}
 </style>
+
+<style id="zg-real-nft-art-polish-v1">
+/* Keep the real Telegram NFT artwork as the focus of the case covers. */
+.eg-reel-item{
+  overflow:hidden;
+  border-color:rgba(255,222,173,.38);
+  background:linear-gradient(150deg,rgba(255,255,255,.17),rgba(255,255,255,.035) 58%),rgba(18,25,39,.82);
+  box-shadow:inset 0 1px rgba(255,255,255,.22),0 9px 22px rgba(0,0,0,.48),0 0 13px rgba(244,177,103,.09);
+}
+.eg-reel-item img{
+  object-fit:contain;
+  animation:zgNftReelFloat 3.2s ease-in-out infinite;
+  filter:drop-shadow(0 7px 10px rgba(0,0,0,.62)) drop-shadow(0 0 7px rgba(255,194,119,.18));
+}
+.eg-reel-item:nth-child(3n) img{animation-delay:-1.05s}
+.eg-reel-item:nth-child(3n + 2) img{animation-delay:-2.1s}
+@keyframes zgNftReelFloat{
+  0%,100%{transform:translateY(2px) scale(.97)}
+  50%{transform:translateY(-4px) scale(1.035)}
+}
+#vCases .case .fan img{
+  animation:zgCaseNftGlow 3.6s ease-in-out infinite;
+}
+#vCases .case .fan img.gift-side-1{animation-delay:-.8s}
+#vCases .case .fan img.gift-side-2{animation-delay:-1.6s}
+#vCases .case .fan img.gift-side-3{animation-delay:-2.4s}
+#vCases .case .fan img.gift-side-4{animation-delay:-3.1s}
+@keyframes zgCaseNftGlow{
+  0%,100%{filter:drop-shadow(0 5px 8px rgba(0,0,0,.58)) drop-shadow(0 0 5px color-mix(in srgb,var(--tc) 36%,transparent))}
+  50%{filter:drop-shadow(0 7px 11px rgba(0,0,0,.52)) drop-shadow(0 0 13px color-mix(in srgb,var(--tc) 78%,transparent))}
+}
+@media(prefers-reduced-motion:reduce){
+  .eg-reel-item img,#vCases .case .fan img{animation:none!important}
+}
+</style>
+
 </body>
 </html>
