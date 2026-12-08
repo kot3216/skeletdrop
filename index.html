@@ -1634,10 +1634,8 @@ main{max-width:760px!important;margin:0 auto!important;padding:12px 18px 125px!i
  </div>
  <div class="eg-card eg-cases" onclick="go('cases')">
   <div class="eg-copy"><div class="eg-pills"><span class="eg-new">✦ NEW</span><span class="eg-online">♟ <b>26</b> играют</span></div><strong>КЕЙСЫ</strong><small>NFT-подарки Telegram внутри</small></div>
-  <div class="eg-gifts">
-   <div><img src="https://denzyve.github.io/cdn-telegram-gifts/assets/webp/gift_5170314324215857265.webp" alt="NFT-подарок"></div>
-   <div><img src="https://denzyve.github.io/cdn-telegram-gifts/assets/webp/gift_5168043875654172773.webp" alt="NFT-подарок"></div>
-   <div><img src="https://denzyve.github.io/cdn-telegram-gifts/assets/webp/gift_5170521118301225164.webp" alt="NFT-подарок"></div>
+  <div class="eg-gifts" aria-label="Прокручивающиеся NFT-подарки">
+   <div class="eg-reel-track"></div><div class="eg-reel-focus"></div>
   </div>
  </div>
  <button class="eg-card eg-arena eg-crash-card" onclick="Crash.open()">
@@ -1646,44 +1644,39 @@ main{max-width:760px!important;margin:0 auto!important;padding:12px 18px 125px!i
  </button>
  <button class="eg-card eg-mini" onclick="Hub.open()">
   <div class="eg-copy"><div class="eg-pills"><span class="eg-new">✦ 3 РЕЖИМА</span><span class="eg-online">♟ <b>67</b> играют</span></div><strong>МИНИ ИГРЫ</strong><small>Плинко · Мины · Больше / меньше</small></div>
-  <div class="eg-mini-art"><span class="eg-mult m1">×1.67</span><svg viewBox="0 0 230 160" role="img" aria-label="Ракета"><g transform="translate(112 78) rotate(35)"><path d="M0 -65 C24 -45 32 -8 24 30 L0 50 -24 30 C-32 -8 -24 -45 0 -65Z" fill="#d9e7ed" stroke="#9aabb9" stroke-width="4"/><path d="M0 -58 C15 -38 19 -7 15 17 L0 32 -15 17 C-19 -7 -15 -38 0 -58Z" fill="#527da6"/><circle cy="-23" r="14" fill="#153b65" stroke="#e9f5ff" stroke-width="5"/><path d="M-22 14 -49 42 -24 38 M22 14 49 42 24 38" fill="#e95c48" stroke="#a52f2a" stroke-width="4"/><path d="M-9 49 0 82 9 49Z" fill="#ffbd45"/><path d="M-5 51 0 77 5 51Z" fill="#ff6b2f"/></g></svg><span class="eg-mult m2">×1.57</span><span class="eg-mult m3">×2.71</span><div class="eg-dots"><i></i><i></i><i></i><i></i><i></i></div></div>
+  <div class="eg-mini-preview" aria-label="Предпросмотр мини-игр">
+   <div class="eg-mini-scene scene-plinko"><span class="scene-name">PLINKO</span><div class="plinko-preview"><i class="plinko-ball"></i><div class="plinko-pins"></div><div class="plinko-bins"><b>×9</b><b>×3</b><b>×1.5</b><b>×3</b><b>×9</b></div></div></div>
+   <div class="eg-mini-scene scene-mines"><span class="scene-name">MINES</span><div class="mines-preview"><i>💎</i><i>✦</i><i>◈</i><i>✦</i><i>💎</i><i>✧</i><i>◈</i><i>✦</i><i>💎</i></div></div>
+   <div class="eg-mini-scene scene-hilo"><span class="scene-name">БОЛЬШЕ / МЕНЬШЕ</span><div class="hilo-preview"><b>7</b><em>VS</em><b class="hilo-next">K</b><span>↑ БОЛЬШЕ</span></div></div>
+   <div class="eg-mini-dots"><i></i><i></i><i></i></div>
+  </div>
  </button>
  <button class="eg-card eg-pvp eg-upgrader-main" onclick="Up.open()">
   <div class="eg-copy"><div class="eg-pills"><span class="eg-darkpill">✦ УЛУЧШЕНИЕ ПОДАРКОВ</span><span class="eg-online">♟ <b>14</b> онлайн</span></div><strong>UPGRADER</strong><small>Преобразуй подарок в более ценный</small></div>
-  <div class="eg-sabers"><svg class="zg-crossed-swords" viewBox="0 0 260 190" role="img" aria-label="Скрещённые красный и синий световые мечи">
-<defs>
- <linearGradient id="zgBlueBlade" x1="0" x2="1"><stop stop-color="#1b68bb"/><stop offset=".38" stop-color="#9de9ff"/><stop offset=".52" stop-color="#fff"/><stop offset=".68" stop-color="#80dfff"/><stop offset="1" stop-color="#1b68bb"/></linearGradient>
- <linearGradient id="zgRedBlade" x1="0" x2="1"><stop stop-color="#9f253d"/><stop offset=".38" stop-color="#ff9ca7"/><stop offset=".52" stop-color="#fff"/><stop offset=".68" stop-color="#ff8294"/><stop offset="1" stop-color="#9f253d"/></linearGradient>
- <linearGradient id="zgSteel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4f7ff"/><stop offset=".24" stop-color="#788ca8"/><stop offset=".5" stop-color="#e7eef8"/><stop offset=".78" stop-color="#526780"/><stop offset="1" stop-color="#d8e4f2"/></linearGradient>
- <linearGradient id="zgGrip" x1="0" x2="1"><stop stop-color="#111c2b"/><stop offset=".5" stop-color="#53657b"/><stop offset="1" stop-color="#172437"/></linearGradient>
- <filter id="zgBlueGlow" x="-100%" y="-30%" width="300%" height="160%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <filter id="zgRedGlow" x="-100%" y="-30%" width="300%" height="160%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-</defs>
-<g transform="translate(130 95) rotate(-43)">
- <path d="M0 -84 Q0 -92 4 -98 Q8 -92 8 -84 L8 35 Q4 42 0 35Z" fill="#c5f4ff" opacity=".35" filter="url(#zgBlueGlow)"/>
- <path d="M3 -99 L7 -87 L7 35 Q4 41 1 35 L1 -87Z" fill="url(#zgBlueBlade)" stroke="#d9f8ff" stroke-width="1"/>
- <path d="M4 -91 L4 30" stroke="#fff" stroke-width="1.4" opacity=".9"/>
- <rect x="-3" y="34" width="14" height="9" rx="3" fill="url(#zgSteel)" stroke="#e5f2ff"/>
- <path d="M-22 42 Q-18 38 -10 39 L18 39 Q25 40 26 45 L22 51 L-20 51Z" fill="url(#zgSteel)" stroke="#dce8f7" stroke-width="1.5"/>
- <path d="M-18 44 H21 M-15 48 H18" stroke="#455a73" stroke-width="1.4"/>
- <rect x="-7" y="50" width="15" height="42" rx="4" fill="url(#zgGrip)" stroke="#a9bdd2" stroke-width="1.3"/>
- <path d="M-6 57 L7 63 M-6 67 L7 73 M-6 77 L7 83" stroke="#b8c8d9" stroke-width="2" opacity=".85"/>
- <rect x="-8" y="88" width="17" height="7" rx="2" fill="url(#zgSteel)"/>
- <path d="M-4 94 L0 103 L5 94Z" fill="#8ea4bd" stroke="#e6f1fc"/>
-</g>
-<g transform="translate(130 95) rotate(43)">
- <path d="M0 -84 Q0 -92 4 -98 Q8 -92 8 -84 L8 35 Q4 42 0 35Z" fill="#ffc0c8" opacity=".35" filter="url(#zgRedGlow)"/>
- <path d="M3 -99 L7 -87 L7 35 Q4 41 1 35 L1 -87Z" fill="url(#zgRedBlade)" stroke="#ffe1e5" stroke-width="1"/>
- <path d="M4 -91 L4 30" stroke="#fff" stroke-width="1.4" opacity=".9"/>
- <rect x="-3" y="34" width="14" height="9" rx="3" fill="url(#zgSteel)" stroke="#fff0f1"/>
- <path d="M-22 42 Q-18 38 -10 39 L18 39 Q25 40 26 45 L22 51 L-20 51Z" fill="url(#zgSteel)" stroke="#f6dce2" stroke-width="1.5"/>
- <path d="M-18 44 H21 M-15 48 H18" stroke="#674a5a" stroke-width="1.4"/>
- <rect x="-7" y="50" width="15" height="42" rx="4" fill="url(#zgGrip)" stroke="#d8aeb7" stroke-width="1.3"/>
- <path d="M-6 57 L7 63 M-6 67 L7 73 M-6 77 L7 83" stroke="#e7c6cd" stroke-width="2" opacity=".85"/>
- <rect x="-8" y="88" width="17" height="7" rx="2" fill="url(#zgSteel)"/>
- <path d="M-4 94 L0 103 L5 94Z" fill="#8ea4bd" stroke="#fff0f1"/>
-</g>
-<circle cx="130" cy="95" r="5" fill="#f3f7ff" stroke="#aebdd0" stroke-width="2"/>
+  <div class="eg-sabers">
+<svg class="zg-crossed-swords" viewBox="0 0 240 170" role="img" aria-label="Синий и красный световые мечи">
+ <defs>
+  <linearGradient id="sBlue" x1="0" x2="1"><stop stop-color="#1878c9"/><stop offset=".5" stop-color="#d8f8ff"/><stop offset="1" stop-color="#249de8"/></linearGradient>
+  <linearGradient id="sRed" x1="0" x2="1"><stop stop-color="#c52d4c"/><stop offset=".5" stop-color="#ffe1e5"/><stop offset="1" stop-color="#ff647d"/></linearGradient>
+  <linearGradient id="sHandle" x1="0" x2="1"><stop stop-color="#47566b"/><stop offset=".5" stop-color="#d7e0eb"/><stop offset="1" stop-color="#53647a"/></linearGradient>
+ </defs>
+ <g transform="translate(120 83) rotate(-39)"><g class="saber-motion-blue">
+  <path d="M-4 8 L-4 -72 Q0 -86 4 -72 L4 8Z" fill="url(#sBlue)" stroke="#bcefff" stroke-width="1.2"/>
+  <path d="M0 -72 V4" stroke="#fff" stroke-width="1.5" opacity=".9"/>
+  <rect x="-6" y="8" width="12" height="9" rx="2" fill="url(#sHandle)"/>
+  <rect x="-5" y="17" width="10" height="37" rx="3" fill="#263447" stroke="#9fb4ca"/>
+  <path d="M-5 26 H5 M-5 36 H5 M-5 46 H5" stroke="#aebfd0" stroke-width="2"/>
+  <path d="M-10 17 H10 L8 22 H-8Z" fill="url(#sHandle)"/>
+ </g></g>
+ <g transform="translate(120 83) rotate(39)"><g class="saber-motion-red">
+  <path d="M-4 8 L-4 -72 Q0 -86 4 -72 L4 8Z" fill="url(#sRed)" stroke="#ffe0e5" stroke-width="1.2"/>
+  <path d="M0 -72 V4" stroke="#fff" stroke-width="1.5" opacity=".9"/>
+  <rect x="-6" y="8" width="12" height="9" rx="2" fill="url(#sHandle)"/>
+  <rect x="-5" y="17" width="10" height="37" rx="3" fill="#263447" stroke="#c7aab2"/>
+  <path d="M-5 26 H5 M-5 36 H5 M-5 46 H5" stroke="#d9bec5" stroke-width="2"/>
+  <path d="M-10 17 H10 L8 22 H-8Z" fill="url(#sHandle)"/>
+ </g></g>
+ <g class="saber-impact"><path d="M108 79l-9 -8m9 8-11 3m11-3 7-10m-7 10 11 6m-11-6 1 13" stroke="#fff4c7" stroke-width="2.4" stroke-linecap="round"/><circle cx="120" cy="83" r="4" fill="#fff"/><circle cx="120" cy="83" r="11" fill="none" stroke="#ffcf7a" stroke-width="1.5"/></g>
 </svg></div>
  </button>
 <div class="hub sd-legacy-hub" aria-hidden="true">
@@ -1872,9 +1865,16 @@ var bs=document.querySelectorAll(".dock button");for(var i=0;i<bs.length;i++)bs[
 if(v==="farm"){Farm.sync();Farm.paint()}if(v==="out")Refs.paint();
 if(a){var e=$(a);if(e){setTimeout(function(){e.scrollIntoView({behavior:"smooth"})},50);return}}scrollTo(0,0)}
 (function(){var bs=document.querySelectorAll(".dock button");for(var i=0;i<bs.length;i++)(function(b){b.onclick=function(){go(b.getAttribute("data-v"),b.getAttribute("data-go"))}})(bs[i])})();
+function paintHomeCovers(){
+var track=document.querySelector(".eg-reel-track");
+if(track&&GIFTS.length){var picks=GIFTS.slice(-10).reverse();if(picks.length<5)picks=GIFTS.slice().reverse();
+var html="";for(var pass=0;pass<2;pass++)for(var i=0;i<picks.length;i++){var g=picks[i];html+='<div class="eg-reel-item"><img src="'+g.img+'" alt="'+g.name+'" '+fb()+'></div>'}
+track.innerHTML=html;track.style.setProperty("--reel-distance","-"+(picks.length*66)+"px")}
+}
 function build(list){GIFTS=[];BY={};list.forEach(function(o){var p=PM[o[1].toLowerCase()];if(!p||BY[o[1]])return;
 var g={name:o[1],price:p,gr:tierOf(p),img:CDN+o[0]+".webp"};BY[g.name]=g;GIFTS.push(g)});
 GIFTS.sort(function(a,b){return a.price-b.price});CASES.forEach(function(c){c._g=null;c._l=null});
+paintHomeCovers();
 var top=GIFTS.slice(-8).reverse(),els=document.querySelectorAll(".lgc");
 for(var i=0;i<els.length;i++){var g=top[i%Math.max(1,top.length)];if(g){els[i].src=g.img;els[i].onerror=function(){this.onerror=null;this.src=STAR}}}
 lastSig="";paint();$("crk").innerHTML=rocket();if(UI&&UI.sp)UI.sp.innerHTML=rocket();var homeRocketSlot=document.querySelector(".eg-crash-rocket .rocket-slot");if(homeRocketSlot)homeRocketSlot.innerHTML=rocket()}
@@ -2365,8 +2365,14 @@ function feedAdd(){if(document.hidden||!GIFTS.length)return;var g=GIFTS[Math.flo
 r.insertAdjacentHTML("afterbegin",'<div class="tk"><img src="'+g.img+'" '+fb()+'><div><s>'+n+'</s><b>'+g.price+' ⭐</b></div></div>');
 while(r.children.length>8)r.lastElementChild.remove()}
 var LT0=Date.now(),LHid=false;
-function hideLoader(){if(LHid)return;LHid=true;var w=Math.max(0,900-(Date.now()-LT0));
+var LHidePending=0;
+function hideLoader(){if(LHid||LHidePending)return;LHidePending=1;var started=Date.now();
+function finish(){if(LHid)return;var imgs=[].slice.call(document.querySelectorAll("#loader .lgc"));
+var pending=imgs.some(function(im){return im.getAttribute("src")&&!im.complete});
+if(pending&&Date.now()-started<1700){setTimeout(finish,90);return}
+LHid=true;var w=Math.max(0,900-(Date.now()-LT0));
 setTimeout(function(){var l=$("loader");if(!l)return;l.classList.add("off");setTimeout(function(){if(l.parentNode)l.remove()},650)},w)}
+finish()}
 (function(){var h="";for(var i=0;i<26;i++)h+='<i class="'+(i%4===0?"b":"")+'" style="left:'+Math.random()*100+'%;top:'+Math.random()*100+'%;width:'+(1+Math.random()*2.1)+'px;height:'+(1+Math.random()*2.1)+'px;animation-duration:'+(2.2+Math.random()*2.8)+'s;animation-delay:'+(-Math.random()*4)+'s"></i>';
 $("stl").innerHTML=h;$("crk").innerHTML=rocket();$("miniPk").innerHTML='<u>PLINKO</u>'+pkCover();
 var ch=[$("mc0"),$("mc1"),$("mc2"),$("mc3")];
@@ -3722,5 +3728,54 @@ input,select,textarea,.fd{border-radius:11px!important;color:#eff6fc!important;b
 }
 </style>
 
+<style id="zg-living-covers-v13">
+/* Live game previews and a continuous NFT reel */
+.eg-card{background:linear-gradient(135deg,rgba(255,255,255,.105),rgba(255,255,255,.025) 52%,rgba(255,255,255,.065))!important;border:1px solid rgba(255,255,255,.17)!important;backdrop-filter:blur(18px) saturate(145%);-webkit-backdrop-filter:blur(18px) saturate(145%);box-shadow:0 16px 36px rgba(0,0,0,.34),inset 0 1px rgba(255,255,255,.17)!important}
+.eg-card:after{border-color:rgba(255,255,255,.105)!important}
+.eg-gifts{right:2%;width:53%;top:14px;bottom:14px;overflow:hidden!important;display:block!important;perspective:none!important;mask-image:linear-gradient(90deg,transparent 0,#000 10%,#000 90%,transparent)}
+.eg-reel-track{position:absolute;left:0;top:50%;height:100%;width:max-content;display:flex;align-items:center;gap:8px;transform:translateY(-50%);animation:zg-reel-scroll 13s linear infinite;will-change:transform}
+.eg-reel-item{width:58px;height:112px;flex:0 0 58px;display:grid;place-items:center;border:1px solid rgba(255,226,177,.3);border-radius:15px;background:linear-gradient(145deg,rgba(255,255,255,.18),rgba(255,255,255,.035));box-shadow:inset 0 1px rgba(255,255,255,.2),0 8px 20px #0006;transform:perspective(400px) rotateY(-9deg)}
+.eg-reel-item img{width:92%;height:92%;object-fit:contain;filter:drop-shadow(0 6px 8px #0009)}
+.eg-reel-focus{position:absolute;z-index:3;left:50%;top:50%;width:66px;height:126px;transform:translate(-50%,-50%);border:1px solid rgba(255,219,157,.82);border-radius:16px;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 0 20px rgba(255,187,103,.32),inset 0 0 18px rgba(255,213,150,.12);pointer-events:none}
+@keyframes zg-reel-scroll{from{transform:translate(0,-50%)}to{transform:translate(var(--reel-distance,-330px),-50%)}}
+.eg-gifts:hover .eg-reel-track{animation-play-state:paused}
+.eg-mini-art{right:1%;width:50%;height:100%;top:0;display:block;overflow:hidden}
+.eg-mini-preview{position:absolute;inset:8px 5px 9px 0;border:1px solid rgba(255,255,255,.15);border-radius:18px;background:linear-gradient(145deg,rgba(255,255,255,.13),rgba(255,255,255,.025));box-shadow:inset 0 1px rgba(255,255,255,.18),0 10px 25px #0005;backdrop-filter:blur(10px);overflow:hidden}
+.eg-mini-scene{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0;transform:translateX(18px) scale(.97);animation:zg-scene-cycle 12s infinite cubic-bezier(.22,.7,.25,1)}
+.scene-plinko{animation-delay:0s}.scene-mines{animation-delay:4s}.scene-hilo{animation-delay:8s}
+@keyframes zg-scene-cycle{0%,3%{opacity:0;transform:translateX(18px) scale(.97)}7%,27%{opacity:1;transform:translateX(0) scale(1)}32%,100%{opacity:0;transform:translateX(-18px) scale(.97)}}
+.scene-name{position:absolute;top:8px;right:9px;color:rgba(255,255,255,.72);font-size:8px;font-weight:950;letter-spacing:1.2px}
+.plinko-preview{position:relative;width:88%;height:76%;padding-top:7px}
+.plinko-pins{position:absolute;inset:8px 12% 20px;background-image:radial-gradient(circle,rgba(231,241,255,.95) 1.7px,transparent 2.3px);background-size:17px 13px;background-position:center}
+.plinko-ball{position:absolute;z-index:2;left:50%;top:4px;width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#7fe8ff 48%,#2888d0);box-shadow:0 0 12px #7fe8ff;animation:zg-ball-drop 2.1s ease-in infinite}
+@keyframes zg-ball-drop{0%{transform:translate(-50%,0)}35%{transform:translate(-18px,30px)}65%{transform:translate(15px,62px)}100%{transform:translate(2px,95px)}}
+.plinko-bins{position:absolute;bottom:0;left:3%;right:3%;display:flex;justify-content:space-around;gap:3px}
+.plinko-bins b{font-size:7px;padding:4px 3px;border-radius:5px;background:rgba(255,190,104,.22);border:1px solid rgba(255,208,143,.35);color:#ffe1aa}
+.mines-preview{width:82%;height:72%;display:grid;grid-template-columns:repeat(3,1fr);gap:5px;transform:rotate(-5deg)}
+.mines-preview i{display:grid;place-items:center;border-radius:8px;border:1px solid rgba(255,255,255,.18);background:linear-gradient(145deg,rgba(150,176,225,.38),rgba(40,54,91,.55));box-shadow:inset 0 1px rgba(255,255,255,.18),0 4px 8px #0005;font-style:normal;font-size:17px;animation:zg-tile-flip 2.6s ease-in-out infinite}
+.mines-preview i:nth-child(3n+2){animation-delay:.35s}.mines-preview i:nth-child(3n){animation-delay:.7s}
+@keyframes zg-tile-flip{0%,22%,100%{transform:rotateY(0);filter:brightness(.8)}40%,70%{transform:rotateY(180deg);filter:brightness(1.25)}}
+.hilo-preview{display:flex;align-items:center;gap:7px;position:relative}
+.hilo-preview b{width:42px;height:58px;display:grid;place-items:center;border-radius:9px;background:linear-gradient(145deg,#fff,#dce5f4);color:#24344c;font-size:25px;box-shadow:0 7px 14px #0006;border:1px solid #fff}
+.hilo-preview b:first-child{transform:rotate(-9deg)}.hilo-preview b.hilo-next{transform:rotate(9deg);animation:zg-card-flip 2.3s ease-in-out infinite}
+.hilo-preview em{font-size:9px;color:#ffd78e;font-weight:1000;font-style:normal}
+.hilo-preview span{position:absolute;bottom:-23px;left:50%;transform:translateX(-50%);font-size:8px;color:#8be7ce;font-weight:900;white-space:nowrap}
+@keyframes zg-card-flip{0%,25%,100%{transform:rotateY(0) rotate(9deg)}45%,75%{transform:rotateY(180deg) rotate(9deg)}}
+.eg-mini-dots{position:absolute;z-index:5;bottom:5px;left:50%;transform:translateX(-50%);display:flex;gap:5px}
+.eg-mini-dots i{width:4px;height:4px;border-radius:50%;background:rgba(255,255,255,.35);animation:zg-dot-cycle 12s infinite}
+.eg-mini-dots i:nth-child(2){animation-delay:4s}.eg-mini-dots i:nth-child(3){animation-delay:8s}
+@keyframes zg-dot-cycle{0%,5%,30%,100%{background:rgba(255,255,255,.28);box-shadow:none}10%,24%{background:#ffe0a6;box-shadow:0 0 7px #ffd38b}}
+.eg-sabers{right:4%;width:49%;height:100%;display:grid;place-items:center}
+.zg-crossed-swords{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 7px 12px rgba(0,0,0,.45))}
+.saber-motion-blue{animation:zg-saber-blue 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 50%}
+.saber-motion-red{animation:zg-saber-red 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 50%}
+@keyframes zg-saber-blue{0%,58%,100%{transform:translate(0,0)}66%{transform:translate(5px,-3px)}72%{transform:translate(-1px,1px)}}
+@keyframes zg-saber-red{0%,58%,100%{transform:translate(0,0)}66%{transform:translate(-5px,-3px)}72%{transform:translate(1px,1px)}}
+.saber-impact{transform-origin:120px 83px;animation:zg-impact 2.6s ease-out infinite}
+@keyframes zg-impact{0%,58%,100%{opacity:0;transform:scale(.35)}64%{opacity:1;transform:scale(1.18)}75%{opacity:0;transform:scale(1.5)}}
+.eg-sabers:after{content:"";position:absolute;width:42%;height:42%;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.14),transparent 70%);pointer-events:none}
+@media(max-width:390px){.eg-reel-item{width:51px;flex-basis:51px;height:102px}.eg-reel-focus{width:57px;height:116px}.eg-mini-preview{inset:10px 3px 11px 0}.hilo-preview b{width:34px;height:49px}.eg-sabers{width:48%;right:2%}}
+@media(prefers-reduced-motion:reduce){.eg-reel-track,.eg-mini-scene,.eg-mini-dots i,.saber-motion-blue,.saber-motion-red,.saber-impact,.plinko-ball,.mines-preview i,.hilo-preview b.hilo-next{animation:none!important}}
+</style>
 </body>
 </html>
